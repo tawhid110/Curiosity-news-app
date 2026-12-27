@@ -102,13 +102,18 @@ async function runPipeline(): Promise<void> {
   const existingPack = readExistingFeed();
   const { knownIds, knownHashes } = collectKnownHashesAndIds(existingPack.discoveries);
 
+  console.log('[daily-pipeline] Fetching NASA APOD, OpenAlex, and NIH/MedlinePlus...');
   const [nasa, openAlex, nih] = await Promise.all([
     fetchNasaApodCandidates(),
     fetchOpenAlexCandidates(),
     fetchNihMedlineCandidates(),
   ]);
+  console.log(
+    `[daily-pipeline] Sources fetched — NASA: ${nasa.length}, OpenAlex: ${openAlex.length}, NIH/MedlinePlus: ${nih.length}. Fetching arXiv...`,
+  );
   // arXiv runs sequentially with strict 3-second pauses between category queries
   const arxiv = await fetchArxivCandidates();
+  console.log(`[daily-pipeline] arXiv fetched: ${arxiv.length} candidates.`);
 
   const allRaw = [...nasa, ...openAlex, ...nih, ...arxiv];
   const candidates = filterAndDeduplicateCandidates(allRaw, knownHashes);

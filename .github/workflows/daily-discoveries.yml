@@ -12,6 +12,7 @@ permissions:
 jobs:
   update-daily-discoveries:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
 
     steps:
       - name: Checkout repository

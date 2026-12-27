@@ -6,6 +6,7 @@ const USER_AGENT = 'CuriosityScienceApp/3.0 (+https://github.com/curiosity-scien
 const ARXIV_CATEGORIES = ['astro-ph', 'q-bio', 'physics.pop-ph', 'cs.AI'] as const;
 export const ARXIV_DELAY_MS = 3000;
 export const MIN_ABSTRACT_WORDS = 50;
+const FETCH_TIMEOUT_MS = 15_000;
 
 export function normalizeCanonicalUrl(rawUrl: string): string {
   const trimmed = rawUrl.trim();
@@ -73,7 +74,10 @@ export async function fetchNasaApodCandidates(): Promise<RawScienceCandidate[]> 
   try {
     const res = await fetch(
       'https://science.nasa.gov/wp-json/wp/v2/apod-basic?per_page=5',
-      { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } },
+      {
+        headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' },
+        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+      },
     );
     if (!res.ok) return [];
     const data = (await res.json()) as Array<Record<string, unknown>>;
@@ -115,7 +119,10 @@ export async function fetchOpenAlexCandidates(): Promise<RawScienceCandidate[]> 
   const since = new Date(Date.now() - 14 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
   const url = `https://api.openalex.org/works?filter=from_publication_date:${since},has_abstract:true,is_oa:true,type:article&sort=cited_by_count:desc&per-page=12`;
   try {
-    const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } });
+    const res = await fetch(url, {
+      headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' },
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    });
     if (!res.ok) return [];
     const data = (await res.json()) as { results?: Array<Record<string, unknown>> };
     const works = Array.isArray(data.results) ? data.results : [];
@@ -170,7 +177,10 @@ export async function fetchArxivCandidates(): Promise<RawScienceCandidate[]> {
     }
     const url = `https://export.arxiv.org/api/query?search_query=cat:${encodeURIComponent(cat)}&sortBy=submittedDate&sortOrder=descending&max_results=4`;
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+      const res = await fetch(url, {
+        headers: { 'User-Agent': USER_AGENT },
+        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+      });
       if (!res.ok) continue;
       const xml = await res.text();
       const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) ?? [];
@@ -210,7 +220,10 @@ export async function fetchNihMedlineCandidates(): Promise<RawScienceCandidate[]
 
   for (const feedUrl of feedUrls) {
     try {
-      const res = await fetch(feedUrl, { headers: { 'User-Agent': USER_AGENT } });
+      const res = await fetch(feedUrl, {
+        headers: { 'User-Agent': USER_AGENT },
+        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+      });
       if (!res.ok) continue;
       const xml = await res.text();
       const items = xml.match(/<item>[\s\S]*?<\/item>/gi) ?? [];

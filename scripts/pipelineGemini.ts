@@ -54,6 +54,7 @@ export async function triageCandidatesWithGemini(
   const interaction = await ai.interactions.create({
     model: DEFAULT_MODEL,
     store: false,
+    generation_config: { thinking_level: 'low' },
     system_instruction:
       'You are the senior science editor of Curiosity magazine. Evaluate up to 30 science research candidates, score each for broad public curiosity appeal (1-10), assign each to one of Curiosity’s exact 8 disciplines, and return only the top 2 to 3 most compelling, diverse, factually clear winners. Prefer variety across disciplines and avoid overly narrow incremental papers.',
     input: `Evaluate these ${batch.length} science candidates and pick the top ${Math.min(maxWinners, batch.length)} winners:\n\n${candidateListText}`,
@@ -140,6 +141,7 @@ export async function writeGroundedArticleWithGemini(
   const interaction = await ai.interactions.create({
     model: DEFAULT_MODEL,
     store: false,
+    generation_config: { thinking_level: 'low' },
     system_instruction: [
       'You are an editorial science writer for Curiosity magazine.',
       'STRICT ANTI-HALLUCINATION RULE: Use ONLY facts, numbers, mechanisms, and claims explicitly stated in the provided source title and abstract/summary text. NEVER invent statistics, sample sizes, dates, institutional names, researcher names, or quotes not present in the source text.',
