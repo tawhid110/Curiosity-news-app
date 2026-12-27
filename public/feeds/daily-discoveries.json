@@ -3,6 +3,357 @@
   "version": "2026-12-27",
   "discoveries": [
     {
+      "id": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b",
+      "title": "Six Years of the Dark Energy Survey Sharpen the Cosmic Picture",
+      "categoryId": "space-astronomy",
+      "hook": "Using 140 million source galaxies, 9 million lens galaxies, and a strict blinding protocol, DES Year 6 doubles its precision on cosmic structure.",
+      "body": [
+        "The culminating six-year dataset from the Dark Energy Survey (DES) sharpens our view of cosmic structure and dark energy. Published in Physical Review D, the analysis spans 5,000 square degrees of sky to a redshift up to about 2. It weaves together three two-point correlation functions, or 3x2pt: cosmic shear among the shapes of 140 million source galaxies, spatial clustering of 9 million lens galaxies, and galaxy-galaxy lensing tying lens positions to background galaxy shapes.",
+        "To keep confirmation bias out of the results, the authors ran the entire analysis under a rigorous blinding protocol. Compared with DES Year 3, the new measurements double the constraining power in the matter-density and clustering-amplitude plane. That factor-of-two gain comes from higher source galaxy density, an extended redshift range, and improved modeling.",
+        "In the flat ΛCDM model, the combined 3x2pt results yield S8 = 0.789 ± 0.012 and matter density Ωm = 0.333 (+0.023, −0.028). Against primary cosmic microwave background (CMB) datasets from 2018, ACT-DR6, and SPT-3G DR1, that represents a 1.8σ full-space difference, or 2.6σ in S8 alone. Combining every DES dark-energy probe for the first time—3x2pt, Type Ia supernovae, baryon acoustic oscillations, and clusters—widens the gap with the CMB to 2.8σ.",
+        "Pairing DES Y6 3x2pt with those CMB measurements and top low-redshift probes (DESI DR2 BAO, DES SNe Ia, and SPT clusters) delivers the tightest ΛCDM constraints to date: S8 = 0.806 (+0.006, −0.007), Ωm = 0.302 ± 0.003, h = 0.683 (+0.003, −0.002), and summed neutrino mass below 0.14 eV (95% confidence level). Allowing dark energy to vary in wCDM gives w = −0.981 (+0.021, −0.022), with no significant preference over ΛCDM."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "What Is 3x2pt?",
+          "detail": "The 3x2pt method joins three two-point correlation functions: cosmic shear from the shapes of 140 million source galaxies, auto-correlations of the positions of 9 million lens galaxies, and galaxy-galaxy lensing cross-correlating lens positions with source shapes. Subsets of the three functions gave consistent cosmological results."
+        },
+        {
+          "heading": "Flexible Dark Energy (wCDM)",
+          "detail": "When dark energy's equation-of-state parameter (w) is allowed to vary, DES Y6 3x2pt alone gives S8 = 0.782 (+0.021, −0.020), Ωm = 0.325 (+0.032, −0.035), and w = −1.12 (+0.26, −0.20). Adding CMB data and low-redshift probes (DESI DR2 BAO, DES SNe Ia, and SPT clusters) narrows w to −0.981 (+0.021, −0.022), showing no significant preference over ΛCDM."
+        }
+      ],
+      "didYouKnow": "A combination of DES Y6 3x2pt with DESI DR2 BAO, DES SNe Ia, and SPT clusters shows a 2.3σ parameter difference from primary CMB anisotropy measurements, while combining all four DES dark-energy probes reaches 2.8σ.",
+      "imageCaption": "Illustration representing weak gravitational lensing and galaxy clustering across large-scale sky surveys, inspired by the Dark Energy Survey's six-year map of 140 million source galaxies and 9 million lens galaxies over 5,000 square degrees.",
+      "imageAttribution": "Physical Review D · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Dark Energy Survey",
+        "Weak Gravitational Lensing",
+        "Galaxy Clustering",
+        "Cosmology",
+        "Dark Energy"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Dark Energy Survey year 6 results: Cosmological constraints from galaxy clustering and weak lensing",
+          "publisher": "Physical Review D",
+          "url": "https://doi.org/10.1103/nnlj-gyr2",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-27",
+      "quizQuestions": [
+        {
+          "id": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b-q1",
+          "discoveryId": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b",
+          "question": "What are the three two-point correlation functions combined in the DES Year 6 3x2pt analysis?",
+          "options": [
+            "Cosmic shear, lens galaxy clustering, and galaxy-galaxy lensing",
+            "Type Ia supernovae, baryon acoustic oscillations, and galaxy clusters",
+            "CMB primary anisotropy, cosmic shear, and neutrino mass oscillations",
+            "Galaxy redshifts, black hole mergers, and gravitational wave echoes"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The 3x2pt analysis combines cosmic shear among the shapes of 140 million source galaxies, auto-correlations in the spatial distribution of 9 million lens galaxies, and galaxy-galaxy lensing linking lens positions to source shapes."
+        },
+        {
+          "id": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b-q2",
+          "discoveryId": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b",
+          "question": "Why did the DES Year 6 analysis achieve a factor-of-two improvement in constraining power in the Ωm–σ8 plane compared with DES Year 3?",
+          "options": [
+            "It doubled the sky area to 10,000 square degrees and dropped weak lensing",
+            "It achieved higher source number density, an extended redshift range, and improved modeling",
+            "It replaced all galaxy observations with cosmic microwave background data",
+            "It analyzed only the wCDM model rather than flat ΛCDM"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "According to the study, the factor-of-two improvement relative to DES Year 3 comes from a higher source galaxy number density, an extended redshift range, and improved modeling."
+        },
+        {
+          "id": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b-q3",
+          "discoveryId": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b",
+          "question": "How did the difference between DES Year 6 3x2pt and the primary CMB anisotropy datasets change when projected solely into the S8 parameter?",
+          "options": [
+            "It vanished completely to 0.0σ",
+            "It narrowed from 2.8σ to 1.8σ",
+            "It widened from a 1.8σ full-space difference to 2.6σ",
+            "It stayed unchanged at 2.3σ"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Against the combined CMB datasets from 2018, ACT-DR6, and SPT-3G DR1, the DES Y6 3x2pt constraints show a 1.8σ full-space parameter difference, which widens to 2.6σ when projected only into S8."
+        },
+        {
+          "id": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b-q4",
+          "discoveryId": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b",
+          "question": "What did the joint fit of DES Y6 3x2pt, CMB datasets, and leading low-redshift probes (DESI DR2 BAO, DES SNe Ia, and SPT clusters) conclude about the dark energy parameter w in wCDM?",
+          "options": [
+            "w = −1.12, strongly ruling out ΛCDM",
+            "w = −0.683, confirming rapid dark energy decay",
+            "w = −0.806, favoring a new fifth force",
+            "w = −0.981, with no significant preference over ΛCDM"
+          ],
+          "correctAnswerIndex": 3,
+          "explanation": "In the wCDM model, the joint fit of Y6 3x2pt, CMB, and low-redshift datasets yields w = −0.981 (+0.021, −0.022), showing no significant preference over standard ΛCDM."
+        },
+        {
+          "id": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b-q5",
+          "discoveryId": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b",
+          "question": "Why did the authors conduct the DES Year 6 analysis under a rigorous blinding protocol?",
+          "options": [
+            "To prevent confirmation biases",
+            "To hide the sky coordinates of the 5,000 square degree footprint",
+            "To artificially reduce the measured value of Ωm",
+            "To combine DES data with DESI DR2 BAO without recalibrating redshifts"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The authors explicitly state that they performed the analysis under a rigorous blinding protocol to prevent confirmation biases."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-27",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "f23d4be28aea0c9bc8177d65"
+    },
+    {
+      "id": "daily-20261227-boltz-1-brings-open-source-power-9759d3",
+      "title": "Boltz-1 Brings Open-Source Power to 3D Biomolecular Modeling",
+      "categoryId": "tech-inventions",
+      "hook": "A peer-reviewed Nature Methods study unveils Boltz-1, an open-source deep learning model that rivals AlphaFold3 in predicting 3D biomolecular complexes while putting its code, weights, and datasets freely within reach.",
+      "body": [
+        "Mapping how biological molecules fit together in three dimensions is fundamental to molecular design and drug discovery. Now, a peer-reviewed study in Nature Methods introduces Boltz-1, an open-source deep learning model built to democratize that challenge. The model approaches—and in many cases matches—the accuracy of AlphaFold3 in predicting the three-dimensional structures of biomolecular complexes.",
+        "Boltz-1 reaches this performance through innovations spanning model architecture, speed optimization, and data processing. Across a diverse range of analyses, the system performs on par with state-of-the-art commercial models, establishing a benchmark for open and accessible tools in structural biology. Instead of confining high-accuracy prediction to closed systems, Boltz-1 brings competitive modeling into public view.",
+        "Alongside its core accuracy, the model introduces two targeted features that refine how structures are generated. First, Boltz-steering is a new inference-time steering technique that can correct physically implausible predictions as the model produces its outputs. Second, pocket conditioning enables predictions to be guided toward specific binding sites, offering tighter focus when examining how molecules connect.",
+        "Case studies in the paper illustrate how Boltz-1 can support both biological discovery and the development of new computational methods. To foster global collaboration, the training and inference code, model weights, datasets, and benchmarks are all released under an MIT license. The result is a robust, shared platform designed to lower barriers and advance biomolecular modeling."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Boltz-steering",
+          "detail": "A new inference-time steering technique built to correct physically implausible predictions in biomolecular structure modeling."
+        },
+        {
+          "heading": "Pocket Conditioning",
+          "detail": "A guidance feature that steers Boltz-1 predictions toward specific binding sites, helping focus structural modeling where molecules interact."
+        }
+      ],
+      "didYouKnow": "Boltz-1 releases its training and inference code, model weights, datasets, and benchmarks together under an MIT license, giving researchers worldwide open access to a platform that performs on par with commercial models.",
+      "imageCaption": "Conceptual illustration representing three-dimensional biomolecular complexes modeled with open-source structural biology tools.",
+      "imageAttribution": "Nature Methods · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "structural biology",
+        "open-source AI",
+        "drug discovery",
+        "molecular modeling",
+        "deep learning"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Boltz-1: democratizing biomolecular interaction modeling",
+          "publisher": "Nature Methods",
+          "url": "https://doi.org/10.1038/s41592-026-03389-z",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-27",
+      "quizQuestions": [
+        {
+          "id": "daily-20261227-boltz-1-brings-open-source-power-9759d3-q1",
+          "discoveryId": "daily-20261227-boltz-1-brings-open-source-power-9759d3",
+          "question": "How does Boltz-1's accuracy compare to AlphaFold3 when predicting 3D biomolecular complex structures?",
+          "options": [
+            "It approaches and in many cases matches AlphaFold3",
+            "It only predicts single protein chains, not complexes",
+            "It requires commercial licensing to reach AlphaFold3 accuracy",
+            "It replaces deep learning with purely manual modeling"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "According to the Nature Methods study, Boltz-1 approaches—and in many cases matches—the accuracy of AlphaFold3 in predicting the three-dimensional structures of biomolecular complexes."
+        },
+        {
+          "id": "daily-20261227-boltz-1-brings-open-source-power-9759d3-q2",
+          "discoveryId": "daily-20261227-boltz-1-brings-open-source-power-9759d3",
+          "question": "What specific problem is Boltz-steering designed to address?",
+          "options": [
+            "Translating protein sequences into text descriptions",
+            "Correcting physically implausible predictions at inference time",
+            "Automatically filing software licenses for datasets",
+            "Eliminating the need for model weights during training"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Boltz-steering is an inference-time steering technique introduced with Boltz-1 to correct physically implausible predictions."
+        },
+        {
+          "id": "daily-20261227-boltz-1-brings-open-source-power-9759d3-q3",
+          "discoveryId": "daily-20261227-boltz-1-brings-open-source-power-9759d3",
+          "question": "What capability does pocket conditioning add to Boltz-1?",
+          "options": [
+            "Compressing model weights to run solely on smartphones",
+            "Generating new commercial patents for discovered molecules",
+            "Guiding structural predictions toward specific binding sites",
+            "Removing the need to evaluate diverse benchmark analyses"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Pocket conditioning enables Boltz-1's structure predictions to be guided toward specific binding sites."
+        },
+        {
+          "id": "daily-20261227-boltz-1-brings-open-source-power-9759d3-q4",
+          "discoveryId": "daily-20261227-boltz-1-brings-open-source-power-9759d3",
+          "question": "Which three technical areas are highlighted as innovations behind Boltz-1?",
+          "options": [
+            "Quantum encryption, hardware manufacturing, and robotics",
+            "Chemical synthesis, clinical trials, and patent law",
+            "Image rendering, voice recognition, and cloud billing",
+            "Model architecture, speed optimization, and data processing"
+          ],
+          "correctAnswerIndex": 3,
+          "explanation": "The model incorporates innovations in model architecture, speed optimization, and data processing to perform on par with state-of-the-art commercial models."
+        },
+        {
+          "id": "daily-20261227-boltz-1-brings-open-source-power-9759d3-q5",
+          "discoveryId": "daily-20261227-boltz-1-brings-open-source-power-9759d3",
+          "question": "Which resources are released under an MIT license to support global collaboration?",
+          "options": [
+            "Only the final research summary and benchmark scores",
+            "Training and inference code, model weights, datasets, and benchmarks",
+            "Inference code alone, with datasets kept strictly proprietary",
+            "Pre-computed binding sites exclusively for commercial partners"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "To foster global collaboration and lower barriers in biomolecular modeling, Boltz-1's training and inference code, model weights, datasets, and benchmarks are all released under an MIT license."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-27",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "9759d3f67c2c51eb32e3e464"
+    },
+    {
+      "id": "daily-20261227-ai-chatbots-rival-human-persuade-11665f",
+      "title": "AI Chatbots Rival Human Persuaders—Until You Know They’re AI",
+      "categoryId": "psychology-brain",
+      "hook": "A sweeping review finds large language models match or beat humans in most direct persuasion comparisons, yet more than half of those reported edges are perceived rather than measured—and fade when the AI source is disclosed.",
+      "body": [
+        "Large Language Models (LLMs) have reshaped persuasive communication by enabling fully automated, personalized, and interactive content generation at an unprecedented scale. In a peer-reviewed survey published in ACM Computing Surveys, researchers reviewed empirical studies evaluating how LLM-based systems influence human attitudes and behaviors across politics, marketing, public health, e-commerce, and charitable giving. At first glance, the verdict sounds striking: in most direct comparisons, LLM systems match or exceed human-authored persuasion.",
+        "Yet the survey uncovers a critical nuance behind those headline wins. Slightly more than half of the reported advantages reflect perceived persuasion rather than measured shifts in actual attitudes or behaviors. The authors also critically examined the experimental designs and success metrics behind the field, drawing a clear line between direct behavioral outcomes and proxy indicators. Even more tellingly, few persuasive advantages were observed when audiences knew the text they were reading was AI-generated.",
+        "What shapes how compelling an AI-generated message becomes? Synthesizing recent empirical evidence, the review identifies five key factors influencing effectiveness: the interaction approach, model scale and capability, prompt design, personalization, and AI source disclosure. Together, these findings show that persuasive power depends not only on a model’s underlying capability, but also on how it is prompted, tailored, delivered interactively, and whether its artificial origin is revealed.",
+        "Even with those caveats, the survey warns that current LLM-based persuasion capabilities pose profound ethical and societal risks. The authors highlight threats to information integrity, fairness and inclusion, privacy, and individual autonomy. Because these automated systems operate across domains tied to everyday decisions, the paper emphasizes an urgent need for ethical guidelines and updated regulatory frameworks."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Perceived vs. Measured Impact",
+          "detail": "The survey distinguishes between direct behavioral outcomes and proxy indicators, finding that slightly more than half of the reported persuasive advantages of LLMs reflect perceived rather than measured persuasion."
+        },
+        {
+          "heading": "Five Drivers of AI Persuasion",
+          "detail": "Empirical studies point to five factors shaping how effective LLM persuasion is: interaction approach, model scale and capability, prompt design, personalization, and AI source disclosure."
+        }
+      ],
+      "didYouKnow": "When audiences know a message was generated by AI, few of the persuasive advantages that large language models otherwise show over human-authored persuasion are observed.",
+      "imageCaption": "Conceptual illustration exploring how source disclosure and audience perception shape the effectiveness of automated, AI-generated persuasive messages.",
+      "imageAttribution": "ACM Computing Surveys · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Artificial Intelligence",
+        "Persuasion",
+        "Large Language Models",
+        "Psychology",
+        "AI Ethics"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Persuasion with Large Language Models: A Survey of Empirical Evidence, Study Methodologies, and Ethical Implications",
+          "publisher": "ACM Computing Surveys",
+          "url": "https://doi.org/10.1145/3875643",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-27",
+      "quizQuestions": [
+        {
+          "id": "daily-20261227-ai-chatbots-rival-human-persuade-11665f-q1",
+          "discoveryId": "daily-20261227-ai-chatbots-rival-human-persuade-11665f",
+          "question": "According to the ACM Computing Surveys review, how do large language models compare to human-authored persuasion in most direct comparisons?",
+          "options": [
+            "They consistently perform worse than human writers",
+            "They match or exceed human-authored persuasion",
+            "They only succeed in political campaigns",
+            "They outperform humans only when audiences know AI wrote the text"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Across the reviewed empirical studies, LLM-based systems matched or exceeded human-authored persuasion in most direct comparisons."
+        },
+        {
+          "id": "daily-20261227-ai-chatbots-rival-human-persuade-11665f-q2",
+          "discoveryId": "daily-20261227-ai-chatbots-rival-human-persuade-11665f",
+          "question": "What key caveat did the survey uncover about slightly more than half of the reported persuasive advantages of LLMs?",
+          "options": [
+            "They occurred exclusively in e-commerce studies",
+            "They were limited to non-interactive messages",
+            "They faded when prompts were personalized",
+            "They reflected perceived rather than measured persuasion"
+          ],
+          "correctAnswerIndex": 3,
+          "explanation": "The authors found that slightly more than half of the reported advantages concerned perceived persuasion rather than measured persuasion."
+        },
+        {
+          "id": "daily-20261227-ai-chatbots-rival-human-persuade-11665f-q3",
+          "discoveryId": "daily-20261227-ai-chatbots-rival-human-persuade-11665f",
+          "question": "What happened to the persuasive advantages of LLMs when the audience knew the text was AI-generated?",
+          "options": [
+            "Few advantages were observed",
+            "The advantages doubled across every domain",
+            "The messages outperformed personalized human writing in every case",
+            "Audiences relied more on proxy indicators"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The survey reported that few persuasive advantages were observed when audiences knew that the text was generated by AI."
+        },
+        {
+          "id": "daily-20261227-ai-chatbots-rival-human-persuade-11665f-q4",
+          "discoveryId": "daily-20261227-ai-chatbots-rival-human-persuade-11665f",
+          "question": "Which of the following is NOT listed in the survey as one of the five key factors influencing LLM persuasion effectiveness?",
+          "options": [
+            "Prompt design",
+            "Personalization",
+            "Message reading time",
+            "AI source disclosure"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The five key factors identified are interaction approach, model scale and capability, prompt design, personalization, and AI source disclosure. Message reading time is not listed."
+        },
+        {
+          "id": "daily-20261227-ai-chatbots-rival-human-persuade-11665f-q5",
+          "discoveryId": "daily-20261227-ai-chatbots-rival-human-persuade-11665f",
+          "question": "Which ethical and societal risk does the survey highlight alongside fairness and inclusion, privacy, and individual autonomy?",
+          "options": [
+            "Hardware manufacturing shortages",
+            "Information integrity",
+            "Software licensing disputes",
+            "Data center water consumption"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The survey warns that LLM-based persuasion poses profound risks to information integrity, fairness and inclusion, privacy, and individual autonomy, reinforcing the need for ethical guidelines and updated regulatory frameworks."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-27",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "11665f6b4dde88251d1ee6f0"
+    },
+    {
       "id": "daily-20261227-europa-carbon",
       "title": "Europa’s Fractured Ice Reveals Carbon Dioxide From Its Hidden Ocean",
       "categoryId": "space-astronomy",
