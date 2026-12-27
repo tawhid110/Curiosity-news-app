@@ -28,7 +28,7 @@ jobs:
 
       - name: Run Daily Science Discovery Pipeline
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.API }}
         run: npx tsx scripts/daily-discovery-pipeline.ts
 
       - name: Commit and push updated daily discoveries feed
