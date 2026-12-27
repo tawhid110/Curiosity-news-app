@@ -21,15 +21,24 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'npm'
 
       - name: Install dependencies
-        run: npm ci
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --no-audit --no-fund --legacy-peer-deps
+          fi
 
       - name: Run Daily Science Discovery Pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.API }}
-        run: npx tsx scripts/daily-discovery-pipeline.ts
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::Missing GEMINI_API_KEY or API repository secret."
+            exit 1
+          fi
+          npx tsx scripts/daily-discovery-pipeline.ts
 
       - name: Commit and push updated daily discoveries feed
         run: |
