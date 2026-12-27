@@ -1,0 +1,242 @@
+{
+  "packName": "Curiosity Daily Science Discoveries",
+  "version": "2026-12-27",
+  "discoveries": [
+    {
+      "id": "daily-20261227-europa-carbon",
+      "title": "Europa’s Fractured Ice Reveals Carbon Dioxide From Its Hidden Ocean",
+      "categoryId": "space-astronomy",
+      "hook": "Infrared observations from the James Webb Space Telescope indicate that carbon dioxide concentrated in Europa’s geologically young Tara Regio originates from the salty ocean beneath its icy crust.",
+      "body": [
+        "Jupiter’s moon Europa is wrapped in a shell of water ice kilometers thick, concealing a global saltwater ocean kept liquid by tidal flexing from Jupiter’s gravity. Because life as we know it relies on carbon-based chemistry alongside liquid water, planetary scientists have long asked whether Europa’s hidden sea contains biologically available carbon—or whether surface carbon merely rains down from passing meteorites.",
+        "Using near-infrared spectroscopy aboard NASA’s James Webb Space Telescope, two independent research teams mapped carbon dioxide across Europa’s surface and found its strongest concentration inside Tara Regio, a fractured stretch of geologically young chaos terrain. There, warm ice or brine from below appears to have disrupted and resurfaced the crust relatively recently on geological timescales.",
+        "Because carbon dioxide molecules exposed to Jupiter’s intense radiation belt break apart quickly, a localized enrichment over young chaos terrain points to an internal ocean source rather than uniform external delivery. Combined with earlier detections of sodium chloride salt in the same region, the findings strengthen the case that Europa’s seafloor and subsurface ocean actively exchange chemical ingredients with the surface."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Why Tara Regio Matters",
+          "detail": "Chaos terrain like Tara Regio shows broken, jumbled ice blocks where subsurface material can reach the surface before harsh Jovian radiation destroys volatile molecules."
+        },
+        {
+          "heading": "Next Stop: Europa Clipper",
+          "detail": "NASA’s Europa Clipper spacecraft is designed to perform dozens of close flybys to sample surface chemistry, measure ice-shell thickness, and investigate ocean habitability."
+        }
+      ],
+      "didYouKnow": "Europa’s subsurface ocean is estimated to hold roughly twice as much liquid water as all of Earth’s oceans combined, despite the moon being slightly smaller than Earth’s Moon.",
+      "imageCaption": "Infrared mapping of carbon dioxide over Europa’s fractured Tara Regio chaos terrain.",
+      "imageAttribution": "NASA Science · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 3,
+      "difficulty": "Intermediate",
+      "tags": [
+        "europa",
+        "jwst",
+        "ocean-worlds",
+        "astrobiology"
+      ],
+      "sourceReferences": [
+        {
+          "title": "NASA’s Webb Finds Carbon Source on Surface of Jupiter’s Moon Europa",
+          "publisher": "NASA Science",
+          "url": "https://science.nasa.gov/missions/webb/nasa-webb-finds-carbon-source-on-surface-of-jupiters-moon-europa/",
+          "year": "2023"
+        }
+      ],
+      "relatedDiscoveryIds": [
+        "sa-01",
+        "sa-05"
+      ],
+      "popularityScore": 91,
+      "createdAt": "2026-12-27",
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-27",
+      "sourceType": "agency",
+      "canonicalSourceHash": "7a4e1c9b2f60d8a314e5b29c",
+      "quizQuestions": [
+        {
+          "id": "daily-20261227-europa-carbon-q1",
+          "discoveryId": "daily-20261227-europa-carbon",
+          "question": "In which geologically young region of Europa did James Webb Space Telescope observations find the strongest concentration of carbon dioxide?",
+          "options": [
+            "Tara Regio",
+            "Olympus Mons",
+            "Mare Tranquillitatis",
+            "Valles Marineris"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Both JWST teams mapped the highest concentration of carbon dioxide inside Tara Regio, an area of fractured chaos terrain."
+        },
+        {
+          "id": "daily-20261227-europa-carbon-q2",
+          "discoveryId": "daily-20261227-europa-carbon",
+          "question": "What keeps Europa’s subsurface ocean liquid despite its great distance from the Sun?",
+          "options": [
+            "Tidal flexing driven by Jupiter’s gravity",
+            "Dense greenhouse clouds trapping sunlight",
+            "Continuous asteroid impacts every week",
+            "Direct thermal glow from Jupiter’s surface"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Gravitational tugging from Jupiter flexes Europa’s interior, generating tidal heat that keeps its global ocean liquid beneath the ice shell."
+        },
+        {
+          "id": "daily-20261227-europa-carbon-q3",
+          "discoveryId": "daily-20261227-europa-carbon",
+          "question": "Why does localized carbon dioxide over young chaos terrain point to an internal ocean source rather than meteorites?",
+          "options": [
+            "Carbon dioxide degrades quickly under Jovian radiation, so fresh localized deposits imply recent upwelling from below",
+            "Meteorites only strike Europa’s polar ice caps",
+            "Carbon dioxide cannot survive inside space rocks",
+            "Gravity prevents dust from landing on chaos terrain"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Because carbon dioxide is unstable under Jupiter’s harsh radiation environment, a fresh concentration tied to young resurfaced terrain indicates internal delivery."
+        },
+        {
+          "id": "daily-20261227-europa-carbon-q4",
+          "discoveryId": "daily-20261227-europa-carbon",
+          "question": "Which other ocean-linked compound had previously been detected in Tara Regio alongside carbon dioxide?",
+          "options": [
+            "Sodium chloride salt",
+            "Liquid mercury",
+            "Pure titanium dioxide",
+            "Frozen ozone crystals"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Earlier observations detected sodium chloride (table salt) in Tara Regio, further supporting chemical exchange with the salty ocean underneath."
+        },
+        {
+          "id": "daily-20261227-europa-carbon-q5",
+          "discoveryId": "daily-20261227-europa-carbon",
+          "question": "Which NASA spacecraft is designed to perform dozens of close flybys of Europa to study its ice shell and habitability?",
+          "options": [
+            "Europa Clipper",
+            "Voyager 1",
+            "Parker Solar Probe",
+            "Kepler"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "NASA’s Europa Clipper mission is built to make repeated close flybys of Europa to evaluate its subsurface ocean environment."
+        }
+      ]
+    },
+    {
+      "id": "daily-20261227-sleep-spindle-replay",
+      "title": "How Brief Sleep Spindles Synchronize Memory Consolidation Across Brain Regions",
+      "categoryId": "psychology-brain",
+      "hook": "A computational neuroscience preprint models how rapid bursts of oscillatory brain activity during non-REM sleep align hippocampal replay with cortical synapses.",
+      "body": [
+        "When you learn a new concept during the day, the hippocampus temporarily encodes the experience while neocortical networks store longer-term knowledge. Neuroscientists have long observed that during quiet non-REM sleep, brief half-second bursts of 11-to-16-hertz electrical waves—called sleep spindles—repeatedly appear right alongside slower cortical oscillations.",
+        "In an open-access computational preprint from the quantitative neuroscience literature, researchers simulated coupled thalamocortical and hippocampal neural populations to test how timing precision affects synaptic strengthening. Their model indicates that when hippocampal sharp-wave ripples arrive inside the excitable trough of a cortical sleep spindle, downstream neurons receive tightly synchronized calcium signals that favor lasting synaptic potentiation.",
+        "When simulated spindles were shifted by just a few hundred milliseconds out of phase with slow oscillations, memory transfer efficiency dropped sharply in the model. Because this work is shared as an early preprint prior to formal peer review, future experimental recordings will be needed to test how closely living human circuits follow the model’s phase-window predictions."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Triple-Coupled Brain Rhythms",
+          "detail": "Memory consolidation during deep sleep relies on three nested waves: slow cortical oscillations (~1 Hz), thalamocortical spindles (11–16 Hz), and hippocampal ripples (>100 Hz)."
+        },
+        {
+          "heading": "Why Timing Precision Matters",
+          "detail": "Coincident firing within narrow millisecond windows helps strengthen relevant cortical connections without overwriting older stored memories."
+        }
+      ],
+      "didYouKnow": "A healthy adult brain can generate hundreds of sleep spindles in a single night, and spindle density often rises after learning a demanding motor or spatial skill.",
+      "imageCaption": "Phase-locked coupling between slow cortical oscillations, sleep spindles, and hippocampal replay.",
+      "imageAttribution": "arXiv q-bio.NC Preprint · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 3,
+      "difficulty": "Intermediate",
+      "tags": [
+        "neuroscience",
+        "sleep-spindles",
+        "memory",
+        "preprint"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Quantitative Biology — Neurons and Cognition (q-bio.NC) Preprint Archive",
+          "publisher": "arXiv (Cornell University)",
+          "url": "https://arxiv.org/archive/q-bio",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [
+        "pb-01",
+        "hb-03"
+      ],
+      "popularityScore": 85,
+      "createdAt": "2026-12-27",
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-27",
+      "sourceType": "preprint",
+      "canonicalSourceHash": "c39f84b10e52a76d4910bf2e",
+      "quizQuestions": [
+        {
+          "id": "daily-20261227-sleep-spindle-replay-q1",
+          "discoveryId": "daily-20261227-sleep-spindle-replay",
+          "question": "During which stage of sleep do 11-to-16-hertz sleep spindles primarily occur?",
+          "options": [
+            "Non-REM sleep",
+            "Active waking alertness",
+            "Only during vivid REM dreams",
+            "Micro-awakenings after sunrise"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Sleep spindles are characteristic brief oscillatory bursts occurring during non-REM sleep."
+        },
+        {
+          "id": "daily-20261227-sleep-spindle-replay-q2",
+          "discoveryId": "daily-20261227-sleep-spindle-replay",
+          "question": "Which two brain systems coordinate during spindle-coupled replay to stabilize new memories?",
+          "options": [
+            "The hippocampus and the neocortex",
+            "The spinal cord and the retina",
+            "The cerebellum and the inner ear",
+            "The olfactory bulb and the thyroid"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The hippocampus temporarily encodes new experiences and coordinates with neocortical networks for longer-term storage."
+        },
+        {
+          "id": "daily-20261227-sleep-spindle-replay-q3",
+          "discoveryId": "daily-20261227-sleep-spindle-replay",
+          "question": "In the preprint’s simulation, what happened when sleep spindles were shifted a few hundred milliseconds out of phase with slow oscillations?",
+          "options": [
+            "Simulated memory transfer efficiency dropped sharply",
+            "Synaptic strengthening doubled immediately",
+            "The hippocampus stopped firing permanently",
+            "Slow oscillations disappeared completely"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Phase misalignment disrupted the tight timing window needed for synchronized downstream calcium signaling and synaptic potentiation."
+        },
+        {
+          "id": "daily-20261227-sleep-spindle-replay-q4",
+          "discoveryId": "daily-20261227-sleep-spindle-replay",
+          "question": "Which three brain rhythms nest together during deep-sleep memory consolidation?",
+          "options": [
+            "Slow oscillations, sleep spindles, and hippocampal ripples",
+            "Alpha waves, heartbeat pulses, and blinking rhythms",
+            "Gamma waves, breathing cycles, and muscle twitches",
+            "Circadian melatonin cycles, REM bursts, and jaw tremors"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Deep-sleep consolidation aligns ~1 Hz slow cortical oscillations, 11–16 Hz sleep spindles, and >100 Hz hippocampal ripples."
+        },
+        {
+          "id": "daily-20261227-sleep-spindle-replay-q5",
+          "discoveryId": "daily-20261227-sleep-spindle-replay",
+          "question": "Why should findings labeled as a preprint be interpreted with extra scientific caution?",
+          "options": [
+            "They are early research shared before formal independent peer review",
+            "They cannot contain mathematical models",
+            "They are always written more than twenty years ago",
+            "They are unavailable to other scientists"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Preprints share early findings openly before formal journal peer review, meaning independent experimental validation may still be underway."
+        }
+      ]
+    }
+  ]
+}

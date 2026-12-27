@@ -1,0 +1,48 @@
+{
+  "packageId": "app.curiosity.science",
+  "host": "curiosity.example.com",
+  "name": "Curiosity — Science Discovery",
+  "launcherName": "Curiosity",
+  "display": "standalone",
+  "themeColor": "#0D1117",
+  "themeColorDark": "#0D1117",
+  "navigationColor": "#F8F6F1",
+  "navigationColorDark": "#0D1117",
+  "navigationDividerColor": "#E4DED2",
+  "navigationDividerColorDark": "#273140",
+  "backgroundColor": "#F8F6F1",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://curiosity.example.com/pwa-512x512.png",
+  "maskableIconUrl": "https://curiosity.example.com/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 250,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "curiosity-release"
+  },
+  "appVersionName": "2.0.0",
+  "appVersionCode": 200,
+  "shortcuts": [
+    {
+      "name": "Daily Discovery",
+      "shortName": "Today",
+      "url": "/?autostart=1",
+      "chosenIconUrl": "https://curiosity.example.com/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://curiosity.example.com/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "orientation": "portrait-primary",
+  "fingerprints": [
+    {
+      "name": "play-app-signing",
+      "value": "REPLACE_WITH_PLAY_CONSOLE_SHA256_FINGERPRINT"
+    }
+  ]
+}

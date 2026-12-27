@@ -1,0 +1,6 @@
+{
+  "name": "Curiosity",
+  "description": "Daily science and knowledge discovery magazine with offline-first articles, interactive quizzes, personal library, and learning progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
