@@ -1,7 +1,358 @@
 {
   "packName": "Curiosity Daily Science Discoveries",
-  "version": "2026-12-27",
+  "version": "2026-12-29",
   "discoveries": [
+    {
+      "id": "daily-20261229-a-single-high-energy-recoil-spar-a625d8",
+      "title": "A Single High-Energy Recoil Sparks Buzz in the Hunt for Dark Matter",
+      "categoryId": "physics-chemistry",
+      "hook": "Deep inside the LUX-ZEPLIN detector, a lone xenon nucleus appears to have taken an unusually hard hit—one that could hint at exotic dark matter physics.",
+      "body": [
+        "Physicists searching for dark matter with the LUX-ZEPLIN (LZ) experiment have spotted a single, intriguing event in an unusually high-energy slice of their data. Analyzing an exposure of 2.84 tonne-years, the team expanded their search for dark matter particles bumping into xenon nuclei to an extended nuclear recoil energy window reaching approximately 270 keV.",
+        "Why look so high? While standard, nominal spin-independent dark matter interactions typically favor gentler nudges, certain theoretical frameworks—specifically effective field theory and inelastic models of dark matter—predict that high-energy recoils should make up a larger fraction of the recoil spectrum.",
+        "In a region where the known background expectation is low, the detector recorded one event with characteristics consistent with a nuclear recoil of 248 ± 23 (stat) ± 23 (sys) keV. To weigh whether this lone signal could be a statistical fluke, the researchers ran a profile likelihood ratio test against the background-only hypothesis.",
+        "The result is a gentle but notable tension: a global significance of 2.6 sigma once look-elsewhere effects are accounted for, with a maximum local significance of 3.4 sigma across the models tested. Published in Physical Review Letters, the team carefully details the event, the statistical background model, and several rare background topologies they considered—keeping expectations measured as they investigate what struck that xenon nucleus."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "The Energy Window",
+          "detail": "The LZ analysis extended its nuclear recoil search up to approximately 270 keV, targeting exotic dark matter models like effective field theory and inelastic interactions."
+        },
+        {
+          "heading": "Statistical Significance",
+          "detail": "The single 248 keV event shows a global significance of 2.6 sigma (accounting for look-elsewhere effects) and a maximum local significance of 3.4 sigma across tested models."
+        }
+      ],
+      "didYouKnow": "The LZ analysis examined a massive total exposure of 2.84 tonne-years to hunt for rare nuclear recoils in xenon.",
+      "imageCaption": "An artist's visualization of a high-energy nuclear recoil inside a liquid xenon dark matter detector.",
+      "imageAttribution": "Physical Review Letters · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Dark Matter",
+        "LUX-ZEPLIN",
+        "Particle Physics",
+        "Nuclear Recoil",
+        "Xenon"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Search for Dark Matter Particle Interactions in an Extended Nuclear Recoil Energy Window with the LUX-ZEPLIN (LZ) Experiment",
+          "publisher": "Physical Review Letters",
+          "url": "https://doi.org/10.1103/zh6b-1771",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-29",
+      "quizQuestions": [
+        {
+          "id": "daily-20261229-a-single-high-energy-recoil-spar-a625d8-q1",
+          "discoveryId": "daily-20261229-a-single-high-energy-recoil-spar-a625d8",
+          "question": "How much total exposure did the LUX-ZEPLIN experiment analyze in this search?",
+          "options": [
+            "1.24 tonne-years",
+            "2.84 tonne-years",
+            "4.50 tonne-years",
+            "248 tonne-years"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The study reports on a search for dark matter particles interacting with xenon nuclei in an exposure of 2.84 tonne-years."
+        },
+        {
+          "id": "daily-20261229-a-single-high-energy-recoil-spar-a625d8-q2",
+          "discoveryId": "daily-20261229-a-single-high-energy-recoil-spar-a625d8",
+          "question": "What was the approximate upper limit of the extended nuclear recoil energy window used in this analysis?",
+          "options": [
+            "100 keV",
+            "200 keV",
+            "270 keV",
+            "500 keV"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The researchers used an extended nuclear recoil energy window up to approximately 270 keV."
+        },
+        {
+          "id": "daily-20261229-a-single-high-energy-recoil-spar-a625d8-q3",
+          "discoveryId": "daily-20261229-a-single-high-energy-recoil-spar-a625d8",
+          "question": "Why did the physicists look at higher-energy nuclear recoils in this search?",
+          "options": [
+            "Standard spin-independent interactions only happen above 200 keV.",
+            "Effective field theory and inelastic dark matter models predict a larger fraction of high-energy recoils.",
+            "Xenon nuclei cannot recoil at lower energies.",
+            "Background noise is completely absent above 200 keV."
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "High-energy recoils account for a larger fraction of the predicted recoil spectrum in effective field theory and inelastic models of dark matter compared to nominal spin-independent interactions."
+        },
+        {
+          "id": "daily-20261229-a-single-high-energy-recoil-spar-a625d8-q4",
+          "discoveryId": "daily-20261229-a-single-high-energy-recoil-spar-a625d8",
+          "question": "What was the measured energy of the single event of interest observed by the LZ experiment?",
+          "options": [
+            "248 ± 23 (stat) ± 23 (sys) keV",
+            "270 ± 10 (stat) ± 10 (sys) keV",
+            "148 ± 23 (stat) ± 23 (sys) keV",
+            "2.6 ± 0.4 (stat) ± 0.3 (sys) keV"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The detector observed one event with characteristics consistent with a nuclear recoil of 248 ± 23 (stat) ± 23 (sys) keV."
+        },
+        {
+          "id": "daily-20261229-a-single-high-energy-recoil-spar-a625d8-q5",
+          "discoveryId": "daily-20261229-a-single-high-energy-recoil-spar-a625d8",
+          "question": "What was the global significance of the tension with the background-only hypothesis after accounting for look-elsewhere effects?",
+          "options": [
+            "1.2 sigma",
+            "2.6 sigma",
+            "3.4 sigma",
+            "5.0 sigma"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "A profile likelihood ratio test found a global significance of 2.6 sigma when accounting for look-elsewhere effects, with a maximum local significance of 3.4 sigma across the models tested."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-29",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "a625d8e98b5a283d15c148f7"
+    },
+    {
+      "id": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a",
+      "title": "Uranus in Infrared: Vertical Rings, Literary Moons, and Cosmic Dependability",
+      "categoryId": "space-astronomy",
+      "hook": "A striking James Webb Space Telescope view captures Uranus's vertical rings and nine of its moons, linking an iconic scene to the timeless laws of planetary motion.",
+      "body": [
+        "In William Shakespeare's Romeo and Juliet, Juliet famously warns against swearing by the 'inconstant moon,' fearing that love might shift as easily as lunar phases. Yet astronomy reveals that moons are far more dependable than she realized. A striking infrared view captured by the James Webb Space Telescope puts that cosmic reliability on full display around one of our Solar System's most unusual worlds: Uranus.",
+        "The image shows the ice giant encircled by its distinctive vertical rings alongside nine of its twenty-nine known moons. In a fitting nod to Juliet's plea, most of the moons orbiting Uranus draw their names from characters created by Shakespeare and the poet Alexander Pope, blending literary history with deep-space observation.",
+        "Beyond the visual spectacle, these distant satellites obey the exact same rules that govern our own Moon around Earth and planets around stars. Every stable orbit in the scene follows Kepler's three laws of planetary motion, which describe the shapes of orbits and explain how orbital speed and period depend on distance.",
+        "Johannes Kepler first established these three laws using Tycho Brahe's careful observations of the Solar System's planets. Later, Isaac Newton demonstrated that Kepler's rules are a natural consequence of gravity. Seen through that lens, the quiet precision of Uranus's rings and moons offers a remarkably steady promise in the night sky."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Literary Nomenclature",
+          "detail": "Most of Uranus's twenty-nine moons are named after characters from the works of William Shakespeare and Alexander Pope."
+        },
+        {
+          "heading": "Origins of Orbital Laws",
+          "detail": "Johannes Kepler derived his three laws of planetary motion from Tycho Brahe's planetary observations, and Isaac Newton later showed they arise naturally from gravity."
+        }
+      ],
+      "didYouKnow": "Although our Moon changes phase as it orbits Earth, its motion—just like the orbits of Uranus's moons—is strictly governed by Kepler's three laws of planetary motion.",
+      "imageCaption": "An infrared image captured by the James Webb Space Telescope shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons.",
+      "imageAttribution": "NASA Astronomy Picture of the Day · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Beginner",
+      "tags": [
+        "Uranus",
+        "James Webb Space Telescope",
+        "Kepler's Laws",
+        "Planetary Rings",
+        "Infrared Astronomy"
+      ],
+      "sourceReferences": [
+        {
+          "title": "The Rings and Moons of Uranus",
+          "publisher": "NASA Astronomy Picture of the Day",
+          "url": "https://apod.nasa.gov/apod/astropix.html",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-29",
+      "quizQuestions": [
+        {
+          "id": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a-q1",
+          "discoveryId": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a",
+          "question": "Which telescope captured the infrared image of Uranus's vertical rings and moons?",
+          "options": [
+            "Hubble Space Telescope",
+            "James Webb Space Telescope",
+            "Chandra X-ray Observatory",
+            "Spitzer Space Telescope"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The source states that the image of Uranus, its vertical rings, and nine of its moons in infrared light was taken by the James Webb Space Telescope."
+        },
+        {
+          "id": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a-q2",
+          "discoveryId": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a",
+          "question": "How many of Uranus's twenty-nine moons are visible in this James Webb Space Telescope image?",
+          "options": [
+            "Five",
+            "Seven",
+            "Nine",
+            "Twelve"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The image shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons."
+        },
+        {
+          "id": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a-q3",
+          "discoveryId": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a",
+          "question": "Whose literary works inspired the names of most of Uranus's moons?",
+          "options": [
+            "Homer and Virgil",
+            "Shakespeare and Alexander Pope",
+            "John Milton and Geoffrey Chaucer",
+            "Mary Shelley and Jules Verne"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Most of Uranus's moons are named for characters from William Shakespeare and Alexander Pope."
+        },
+        {
+          "id": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a-q4",
+          "discoveryId": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a",
+          "question": "Whose observations did Johannes Kepler use to establish his three laws of planetary motion?",
+          "options": [
+            "Galileo Galilei",
+            "Isaac Newton",
+            "Tycho Brahe",
+            "Edwin Hubble"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Johannes Kepler established his three laws from Tycho Brahe's observations of the motion of Solar System planets."
+        },
+        {
+          "id": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a-q5",
+          "discoveryId": "daily-20261229-uranus-in-infrared-vertical-ring-e8a97a",
+          "question": "What did Isaac Newton later show about Kepler's three laws of planetary motion?",
+          "options": [
+            "They only apply to moons around gas giants",
+            "They are a natural consequence of gravity",
+            "They only work in infrared light",
+            "They do not describe orbital speed"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Isaac Newton later showed that Kepler's three laws of planetary motion are a natural consequence of gravity."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-29",
+      "sourceType": "agency",
+      "canonicalSourceHash": "e8a97a9f38767bee60445443"
+    },
+    {
+      "id": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956",
+      "title": "Polite in Theory, Clueless in Practice: Why Robot AI Ignores Local Etiquette",
+      "categoryId": "tech-inventions",
+      "hook": "Ask an AI model about cultural customs and it often passes the test—yet when it chooses what a humanoid robot should actually do, it picks the same action in nearly every country.",
+      "body": [
+        "As language models increasingly take on the job of planning actions for humanoid robots working in homes, manners matter. What counts as polite depends heavily on geography: in Germany, a gift is usually opened in front of the giver, while in China it is typically put aside. In a preliminary preprint posted on arXiv, researchers tested whether knowing the country actually changes the action a language model selects for a robot.",
+        "The authors collected 142 documented country-norm pairs across five families of etiquette and evaluated seven open-weight language models ranging from 7 to 8 billion parameters. To measure performance, they introduced a metric called country sensitivity, which tracks how well a model ranks countries with a documented norm above other countries, with 0.5 representing random chance.",
+        "The gap between knowledge and action was stark. When models were simply asked about a cultural custom, their average country sensitivity reached 0.69. When asked to pick the robot's next action, however, sensitivity dropped to 0.41—worse than chance. In 92% of the tested scenes, a model chose the exact same action for all 75 countries.",
+        "Simple prompt tweaks helped only partially. Naming the country first in the prompt nudged country sensitivity from 0.46 to 0.56 for the single wording tested, though the chosen action still rarely changed. Only when the authors explicitly stated the cultural norm in the prompt did norm-consistent actions jump from 54.4% to 92.1%. The researchers report that future evaluations of robot planners should vary the country and check whether the selected action actually changes."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "What Is Country Sensitivity?",
+          "detail": "Country sensitivity measures how well a language model's preference ranks countries with a documented cultural norm above other countries, where 0.5 is equal to random chance."
+        },
+        {
+          "heading": "The Study Scope",
+          "detail": "The authors evaluated 7 open-weight language models (7 to 8 billion parameters) using 142 documented country-norm pairs across five families of etiquette and 75 countries."
+        }
+      ],
+      "didYouKnow": "In 92% of the scenes tested in the preprint, a language model selected the exact same robot action regardless of which of the 75 countries was named.",
+      "imageCaption": "Language models may know that gift-opening customs differ between countries like Germany and China, yet still direct humanoid robots to perform the same action everywhere.",
+      "imageAttribution": "arXiv (cs.AI) · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Robotics",
+        "Artificial Intelligence",
+        "Humanoid Robots",
+        "Language Models",
+        "Cultural Etiquette"
+      ],
+      "sourceReferences": [
+        {
+          "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+          "publisher": "arXiv (cs.AI)",
+          "url": "https://arxiv.org/abs/2612.43528v1",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-29",
+      "quizQuestions": [
+        {
+          "id": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956-q1",
+          "discoveryId": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956",
+          "question": "According to the study, how do gift-opening norms differ between Germany and China?",
+          "options": [
+            "Gifts are opened in front of the giver in Germany and put aside in China",
+            "Gifts are put aside in Germany and opened immediately in China",
+            "Gifts are never accepted in Germany and opened outside in China",
+            "Both countries follow the exact same gift-opening etiquette"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The source states that a gift is usually opened in front of the giver in Germany and put aside in China."
+        },
+        {
+          "id": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956-q2",
+          "discoveryId": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956",
+          "question": "What does a country sensitivity score of 0.5 represent?",
+          "options": [
+            "Perfect cultural accuracy",
+            "Random chance",
+            "Complete failure to respond",
+            "The average score when choosing a robot's action"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Country sensitivity measures how well a model ranks countries with a documented norm above other countries, with 0.5 representing chance."
+        },
+        {
+          "id": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956-q3",
+          "discoveryId": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956",
+          "question": "How did the models' average country sensitivity change when moving from answering about a custom to selecting a robot's next action?",
+          "options": [
+            "It rose from 0.41 to 0.69",
+            "It stayed steady at 0.56",
+            "It dropped from 0.69 to 0.41",
+            "It dropped from 0.92 to 0.54"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The average country sensitivity was 0.69 when models were asked about a custom, but fell to 0.41 when they had to select the next action."
+        },
+        {
+          "id": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956-q4",
+          "discoveryId": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956",
+          "question": "In what percentage of scenes did a model select the exact same action for all 75 countries?",
+          "options": [
+            "54.4%",
+            "69%",
+            "75%",
+            "92%"
+          ],
+          "correctAnswerIndex": 3,
+          "explanation": "In 92% of the scenes, a model selected the same action for all 75 countries."
+        },
+        {
+          "id": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956-q5",
+          "discoveryId": "daily-20261229-polite-in-theory-clueless-in-pra-6ac956",
+          "question": "What raised the share of norm-consistent actions from 54.4% to 92.1%?",
+          "options": [
+            "Stating the cultural norm explicitly in the prompt",
+            "Naming the country first in the prompt",
+            "Increasing the model size beyond 8 billion parameters",
+            "Asking the model to explain the custom twice"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Stating the norm in the prompt raised the share of norm-consistent actions from 54.4% to 92.1%, whereas naming the country first only moved country sensitivity from 0.46 to 0.56."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-29",
+      "sourceType": "preprint",
+      "canonicalSourceHash": "6ac95616bc401d8dc12d6684"
+    },
     {
       "id": "daily-20261227-six-years-of-the-dark-energy-sur-f23d4b",
       "title": "Six Years of the Dark Energy Survey Sharpen the Cosmic Picture",
