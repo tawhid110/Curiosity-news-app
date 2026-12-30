@@ -1,7 +1,358 @@
 {
   "packName": "Curiosity Daily Science Discoveries",
-  "version": "2026-12-29",
+  "version": "2026-12-30",
   "discoveries": [
+    {
+      "id": "daily-20261230-einstein-passes-again-91-cosmic--c05d28",
+      "title": "Einstein Passes Again: 91 Cosmic Collisions Test General Relativity",
+      "categoryId": "space-astronomy",
+      "hook": "Using 91 colliding black holes and neutron stars detected by LIGO, Virgo, and KAGRA, physicists have put Einstein's theory of general relativity through one of its most rigorous tests yet.",
+      "body": [
+        "Every time two massive black holes or neutron stars spiral together and collide, they send ripples through spacetime known as gravitational waves. In a peer-reviewed study published in The Astrophysical Journal Letters, researchers analyzed these cosmic signals from the fourth Gravitational-Wave Transient Catalog (GWTC-4.0) to look for any cracks in Albert Einstein's general relativity. Drawing on data from the LIGO–Virgo–KAGRA detectors up through the first part of the fourth observing run (O4a), the team combined 42 confident new signals with 49 events from earlier runs.",
+        "To be included in the analysis, each signal had to be detected by at least two observatories with a false-alarm rate of no more than one in a thousand years. The researchers then applied eight parameterized tests designed to catch subtle departures from general relativity or signs of line-of-sight acceleration. These tests searched for alterations to post-Newtonian parameters, unexpected spin-induced quadrupole moments that would differ from those of a Kerr black hole in general relativity, and dispersive or birefringent effects as the waves traveled across space.",
+        "The verdict was decisive: Einstein's theory continues to hold up. The team found no evidence for physics beyond general relativity, no unexpected spin-induced quadrupole moments, and no evidence for line-of-sight acceleration. More than 90% of the analyzed events included the null result—meaning zero deviation from the theory—within their 90% credible intervals. Even the small fraction of events showing slight shifts were not statistically surprising given background detector noise, though the researchers also discussed possible systematic effects.",
+        "With a larger catalog of 91 events, the scientists tightened their constraints on potential deviations to the best levels achieved to date. Constraints on post-Newtonian coefficients improved by factors of 1.2 to 5.5, aided in part by allowing the deviations to affect more of the gravitational waveform. The team also tightened the upper limit on the mass of the graviton, the hypothetical particle carrying gravity, to no more than 1.92 × 10−23 eV/c² at 90% credibility."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Strict Signal Selection",
+          "detail": "To ensure reliability, the analysis included only 91 events (42 from O4a and 49 from earlier runs) detected by at least two observatories with false-alarm rates of 10−3 per year or lower."
+        },
+        {
+          "heading": "Eight Parameterized Tests",
+          "detail": "Researchers looked for deviations across eight tests, covering post-Newtonian parameters, spin-induced quadrupole moments, dispersive or birefringent wave propagation, and line-of-sight acceleration."
+        }
+      ],
+      "didYouKnow": "Based on these 91 gravitational-wave events, physicists updated the upper bound on the mass of the graviton—the hypothetical particle of gravity—to no more than 1.92 × 10−23 eV/c² at 90% credibility.",
+      "imageCaption": "Gravitational waves from colliding black holes and neutron stars detected by LIGO, Virgo, and KAGRA allow physicists to test Einstein's general relativity with unprecedented precision.",
+      "imageAttribution": "The Astrophysical Journal Letters · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "general relativity",
+        "gravitational waves",
+        "LIGO-Virgo-KAGRA",
+        "black holes",
+        "GWTC-4.0"
+      ],
+      "sourceReferences": [
+        {
+          "title": "GWTC-4.0: Tests of General Relativity. II. Parameterized Tests",
+          "publisher": "The Astrophysical Journal Letters",
+          "url": "https://doi.org/10.3847/2041-8213/ae907a",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-30",
+      "quizQuestions": [
+        {
+          "id": "daily-20261230-einstein-passes-again-91-cosmic--c05d28-q1",
+          "discoveryId": "daily-20261230-einstein-passes-again-91-cosmic--c05d28",
+          "question": "How many total compact binary coalescence events were analyzed in this study?",
+          "options": [
+            "42 events",
+            "49 events",
+            "91 events",
+            "100 events"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The study combined 42 confident signals from the first part of the fourth observing run (O4a) with 49 events from previous observing runs, totaling 91 events."
+        },
+        {
+          "id": "daily-20261230-einstein-passes-again-91-cosmic--c05d28-q2",
+          "discoveryId": "daily-20261230-einstein-passes-again-91-cosmic--c05d28",
+          "question": "What false-alarm rate threshold was required for a signal to be included in the analysis?",
+          "options": [
+            "Less than or equal to 10−3 per year",
+            "Less than or equal to 10−1 per year",
+            "Less than or equal to 1 per year",
+            "Less than or equal to 10−6 per year"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Researchers restricted their analysis to confident signals measured by at least two detectors with false-alarm rates of 10−3 per year or lower."
+        },
+        {
+          "id": "daily-20261230-einstein-passes-again-91-cosmic--c05d28-q3",
+          "discoveryId": "daily-20261230-einstein-passes-again-91-cosmic--c05d28",
+          "question": "What was the overall conclusion regarding physics beyond general relativity?",
+          "options": [
+            "Strong evidence was found for new physics in half of the events.",
+            "No evidence was found for physics beyond general relativity.",
+            "General relativity failed to explain spin-induced quadrupole moments.",
+            "Most events showed significant line-of-sight acceleration."
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Overall, the researchers found no evidence for physics beyond general relativity, with more than 90% of the events including the null result (no deviation) within their 90% credible intervals."
+        },
+        {
+          "id": "daily-20261230-einstein-passes-again-91-cosmic--c05d28-q4",
+          "discoveryId": "daily-20261230-einstein-passes-again-91-cosmic--c05d28",
+          "question": "By what factor did constraints on the post-Newtonian (PN) coefficients improve?",
+          "options": [
+            "Factors of 1.2 to 5.5",
+            "Factors of 2.0 to 10.0",
+            "Factors of 5.5 to 12.0",
+            "They did not improve"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "With the increased number of events and by allowing deviations to affect more of the waveform, the team improved constraints on PN coefficients by factors of 1.2 to 5.5."
+        },
+        {
+          "id": "daily-20261230-einstein-passes-again-91-cosmic--c05d28-q5",
+          "discoveryId": "daily-20261230-einstein-passes-again-91-cosmic--c05d28",
+          "question": "What updated upper bound did the study place on the mass of the graviton at 90% credibility?",
+          "options": [
+            "1.92 × 10−19 eV/c²",
+            "1.92 × 10−21 eV/c²",
+            "1.92 × 10−23 eV/c²",
+            "1.92 × 10−25 eV/c²"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The study updated the bound on the mass of the graviton, at 90% credibility, to no more than 1.92 × 10−23 eV/c²."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-30",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "c05d284bd844cfbf6c96cdc1"
+    },
+    {
+      "id": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e",
+      "title": "A 248 keV Mystery Inside the LUX-ZEPLIN Detector",
+      "categoryId": "physics-chemistry",
+      "hook": "One unusually energetic collision has physicists testing whether exotic dark matter models can explain a lone signal at the edge of detection.",
+      "body": [
+        "Physicists hunting for dark matter inside the LUX-ZEPLIN (LZ) detector have spotted a single intriguing event: a nuclear recoil carrying 248 keV of energy, recorded during a 2.84 tonne-year exposure. While far from a confirmed discovery—carrying a maximum local significance of 3.4σ and a global significance of 2.6σ—the event has sparked intense theoretical scrutiny. In a study published in Physical Review D, researchers examined whether particle dark matter models can produce this high-energy recoil while still matching the universe's observed dark matter abundance and obeying indirect-detection limits.",
+        "The team found that standard elastic spin-independent scattering struggles to explain a solitary 248 keV hit, because that interaction tends to produce a spectrum concentrated at much lower energies. By contrast, elastic spin-dependent (SD) O4 scattering remains a viable explanation. Even more naturally, endothermic scattering—a process that requires energy input to bump a dark matter particle into a slightly heavier excited state—suppresses the low-energy rate and shifts the recoil spectrum straight toward the observed energy.",
+        "To bring this mechanism to life, the authors explored two theoretical realizations. A thermal pseudo-Dirac fermion with an off-diagonal vector interaction fits the bill: at a mass near 1 TeV, the relic-density requirement predicts a cross-section of roughly 6.5 × 10−43 cm2, while a mass splitting of about 297 keV nudges the recoil into the LZ event region. Because early-universe freeze-out happens mainly through coannihilation and the excited state depletes over time, present-day indirect-detection signals are strongly suppressed.",
+        "A second, more predictive candidate is a thermal Higgsino. Its relic abundance pins its mass near 1.1 TeV, and reproducing the LZ event requires a mass splitting of about 377 keV. Crucially, this interpretation offers a concrete way forward for astronomers: it is testable through an associated gamma-ray line signal. By combining direct detection, relic density, and indirect detection, the study sharply narrows the viable explanations and gives future searches clear targets."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Why Standard Scattering Falls Short",
+          "detail": "Using published LZ efficiency and operator significances, the authors show that elastic spin-independent scattering concentrates events at lower energies, making a lone 248 keV recoil unlikely. Endothermic scattering naturally suppresses low-energy hits and shifts the expected spectrum upward."
+        },
+        {
+          "heading": "Two Competing Particle Candidates",
+          "detail": "A thermal pseudo-Dirac fermion near 1 TeV matches the event with a 297 keV mass splitting, while a thermal Higgsino near 1.1 TeV requires a 377 keV splitting. The Higgsino scenario stands out because it predicts a testable gamma-ray line signal."
+        }
+      ],
+      "didYouKnow": "In the 2.84 tonne-year LUX-ZEPLIN exposure, the single 248 keV nuclear-recoil candidate reached a maximum local significance of 3.4σ and a global significance of 2.6σ—enough to intrigue theorists, though still short of a confirmed discovery.",
+      "imageCaption": "Artist's concept of a high-energy nuclear recoil inside a dark matter detector, inspired by the 248 keV event reported by the LUX-ZEPLIN Collaboration.",
+      "imageAttribution": "Physical Review D · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Advanced",
+      "tags": [
+        "dark matter",
+        "LUX-ZEPLIN",
+        "particle physics",
+        "nuclear recoil",
+        "endothermic scattering"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Dark matter at the kinematic edge: Interpreting the 248 keV LZ nuclear-recoil candidate",
+          "publisher": "Physical Review D",
+          "url": "https://doi.org/10.1103/tnvr-r2bn",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-30",
+      "quizQuestions": [
+        {
+          "id": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e-q1",
+          "discoveryId": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e",
+          "question": "How much energy was associated with the single nuclear-recoil event reported by the LUX-ZEPLIN (LZ) Collaboration?",
+          "options": [
+            "100 keV",
+            "248 keV",
+            "297 keV",
+            "377 keV"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The LUX-ZEPLIN Collaboration reported one event consistent with a 248 keV nuclear recoil in a 2.84 tonne-year exposure."
+        },
+        {
+          "id": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e-q2",
+          "discoveryId": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e",
+          "question": "Why does standard elastic spin-independent (SI) scattering poorly explain the isolated LZ event?",
+          "options": [
+            "Its recoil spectrum is concentrated at lower energies.",
+            "It cannot occur inside a detector of LZ's size.",
+            "It always produces an associated gamma-ray line signal.",
+            "It requires a mass splitting greater than 1 TeV."
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The authors show that elastic spin-independent scattering poorly explains an isolated high-energy recoil because its spectrum is concentrated at lower energies."
+        },
+        {
+          "id": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e-q3",
+          "discoveryId": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e",
+          "question": "How does endothermic scattering help match the observed 248 keV recoil?",
+          "options": [
+            "It eliminates all dark matter relic abundance.",
+            "It increases the low-energy recoil rate.",
+            "It suppresses the low-energy rate and shifts the recoil spectrum toward the observed energy.",
+            "It converts the dark matter particle into a photon."
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Endothermic scattering naturally suppresses the low-energy rate and shifts the recoil spectrum upward toward the 248 keV region."
+        },
+        {
+          "id": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e-q4",
+          "discoveryId": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e",
+          "question": "In the thermal pseudo-Dirac fermion model with a mass near 1 TeV, what mass splitting is needed to shift the recoil spectrum into the LZ event region?",
+          "options": [
+            "248 keV",
+            "297 keV",
+            "377 keV",
+            "1.1 TeV"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "For the thermal pseudo-Dirac fermion with mχ ≃ 1 TeV, a splitting of δ ≃ 297 keV shifts the recoil spectrum into the LZ event region."
+        },
+        {
+          "id": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e-q5",
+          "discoveryId": "daily-20261230-a-248-kev-mystery-inside-the-lux-a8065e",
+          "question": "How can the thermal Higgsino interpretation of the LZ event be tested in the future?",
+          "options": [
+            "Through its associated gamma-ray line signal.",
+            "By measuring a lower-energy elastic spin-independent spectrum.",
+            "By observing an increase in low-energy recoils inside LZ.",
+            "Through the decay of the excited state into neutrinos."
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The study notes that the thermal Higgsino interpretation is testable through the associated gamma-ray line signal."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-30",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "a8065e9587c0032054a15443"
+    },
+    {
+      "id": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1",
+      "title": "How AI Recruitment Tools Can More Than Double Top Female Tech Applicants",
+      "categoryId": "tech-inventions",
+      "hook": "Fears about biased hiring algorithms are widespread, yet two field experiments in the tech sector reveal that AI recruitment tools can actually boost gender diversity on both sides of the hiring process.",
+      "body": [
+        "Artificial intelligence is rapidly transforming how people apply for jobs and how employers evaluate them. While much of the public conversation focuses on the risk of algorithmic bias, a peer-reviewed study published in the Journal of Labor Economics puts that concern to the test using two field experiments in the male-dominated technology sector.",
+        "The researchers examined how AI recruitment tools affect gender diversity both overall and separately across labor supply and labor demand. Their findings challenge common assumptions: introducing AI into the hiring pipeline shifted the gender distribution of potential hires and, in some cases, more than doubled the fraction of top applicants who were women.",
+        "On the supply side, AI tools narrowed the gender gap in application completion rates. Complementary survey evidence suggests that anticipated bias plays a key role, with women more likely to finish their applications when they know they will be assessed by AI rather than human evaluators.",
+        "On the demand side, giving human evaluators access to applicants' AI scores closed the gender gap in assessments that otherwise disadvantaged female candidates. Notably, the authors conclude that an AI tool would have to be substantially biased against women before it would produce lower gender diversity than traditional hiring without AI."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Supply-Side Shift",
+          "detail": "When assessed by AI instead of human evaluators, women were more likely to finish applying, reducing the gender gap in application completion rates."
+        },
+        {
+          "heading": "Demand-Side Balance",
+          "detail": "Providing human evaluators with applicants' AI scores eliminated the gender gap in assessments that otherwise put female candidates at a disadvantage."
+        }
+      ],
+      "didYouKnow": "According to the study, an AI recruitment tool would have to be substantially biased against women to yield less gender diversity than hiring without AI.",
+      "imageCaption": "Conceptual illustration of AI-assisted recruitment evaluating job applications in the technology sector.",
+      "imageAttribution": "Journal of Labor Economics · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Artificial Intelligence",
+        "Recruitment",
+        "Gender Diversity",
+        "Technology Sector",
+        "Field Experiments"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Does Artificial Intelligence Help or Hurt Gender Diversity?Evidence from Two Field Experiments on Recruitment in Tech",
+          "publisher": "Journal of Labor Economics",
+          "url": "https://doi.org/10.1086/745464",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-30",
+      "quizQuestions": [
+        {
+          "id": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1-q1",
+          "discoveryId": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1",
+          "question": "What overall effect did AI recruitment tools have on top applicants in the two field experiments?",
+          "options": [
+            "They reduced the number of women in the applicant pool by half",
+            "They had no measurable effect on the gender distribution of hires",
+            "They in some cases more than doubled the fraction of top applicants who were women",
+            "They only benefited male applicants on the demand side"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The study found that using AI in recruitment changed the gender distribution of potential hires, in some cases more than doubling the fraction of top applicants that are women."
+        },
+        {
+          "id": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1-q2",
+          "discoveryId": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1",
+          "question": "On the labor supply side, what specific gap did the use of AI reduce?",
+          "options": [
+            "The gender gap in starting salary negotiations",
+            "The gender gap in application completion rates",
+            "The gender gap in technical degree attainment",
+            "The gender gap in years of prior work experience"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "On the supply side, the researchers observed that the use of AI reduces the gender gap in application completion rates."
+        },
+        {
+          "id": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1-q3",
+          "discoveryId": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1",
+          "question": "According to complementary survey evidence, what drives increased female application completion when AI is used?",
+          "options": [
+            "Shorter application forms required by AI systems",
+            "Higher advertised wages for AI-screened roles",
+            "Anticipated bias from human evaluators compared to AI",
+            "Guaranteed interviews for all applicants"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Complementary survey evidence suggests that anticipated bias is a driver of increased female application completion when candidates are assessed by AI instead of human evaluators."
+        },
+        {
+          "id": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1-q4",
+          "discoveryId": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1",
+          "question": "How did AI affect the demand side of recruitment in the study?",
+          "options": [
+            "Providing evaluators with applicants' AI scores closed the gender gap in assessments",
+            "Removing all human evaluators lowered overall diversity",
+            "AI scores increased the disadvantage faced by female applicants",
+            "Evaluators ignored AI scores when reviewing top candidates"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "On the demand side, providing evaluators with applicants' AI scores closed the gender gap in assessments that otherwise disadvantage female applicants."
+        },
+        {
+          "id": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1-q5",
+          "discoveryId": "daily-20261230-how-ai-recruitment-tools-can-mor-7207e1",
+          "question": "What did the study conclude about algorithmic bias against women in this context?",
+          "options": [
+            "Even slight AI bias makes AI worse for diversity than human hiring",
+            "AI tools are completely incapable of displaying any bias",
+            "The AI tool would have to be substantially biased against women to result in lower gender diversity than without AI",
+            "Only human-only hiring can achieve gender balance in tech"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The authors show that the AI tool would have to be substantially biased against women to result in a lower level of gender diversity than found without AI."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-30",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "7207e196bf7d3e9636cee3d0"
+    },
     {
       "id": "daily-20261229-a-single-high-energy-recoil-spar-a625d8",
       "title": "A Single High-Energy Recoil Sparks Buzz in the Hunt for Dark Matter",
