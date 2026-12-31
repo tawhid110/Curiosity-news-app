@@ -1,7 +1,357 @@
 {
   "packName": "Curiosity Daily Science Discoveries",
-  "version": "2026-12-30",
+  "version": "2026-12-31",
   "discoveries": [
+    {
+      "id": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f",
+      "title": "How Hungry Is AI? Measuring the Hidden Footprint of Every Prompt",
+      "categoryId": "tech-inventions",
+      "hook": "A single AI query seems weightless—until you multiply it by hundreds of billions. A peer-reviewed study in Communications of the ACM reveals a 65-fold energy gap between leading language models and translates their daily appetite into homes, drinking water, and forests.",
+      "body": [
+        "To make the environmental cost of artificial intelligence tangible, researchers introduced an infrastructure-aware benchmarking framework that measures the operational footprint of running 30 state-of-the-art large language models (LLMs) in commercial datacenters. Rather than relying on rough estimates, the framework combines public API performance data with company- and region-specific environmental multipliers and statistical inference of the underlying hardware configurations.",
+        "The gap between models is striking. The most energy-intensive systems consume more than 29 watt-hours (Wh) per long prompt—over 65 times the energy required by the most efficient models. Even a seemingly tiny short query using 0.42 Wh adds up quickly at global scale. When scaled to 772 billion queries (assuming an 80 percent short and 20 percent medium-length prompt split), the annual electricity demand equals that of 35,000 to 42,000 U.S. homes.",
+        "Electricity is only part of the equation. At that same scale of 772 billion queries, the evaporative freshwater required to cool datacenters matches the annual drinking needs of 1.2 to 1.4 million people, while the resulting carbon emissions would require a Chicago-sized forest to offset. To help compare trade-offs, the authors applied cross-efficiency Data Envelopment Analysis (DEA) to rank models by performance relative to their environmental costs, alongside a dynamically updated dashboard tracking energy, water, and carbon metrics.",
+        "The findings point to a growing paradox in technology: as AI becomes cheaper and faster, wider global adoption drives disproportionate resource consumption. By offering a standardized, empirically grounded benchmark, the study lays a foundation for greater sustainability accountability in how AI systems are built and deployed."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "How the Benchmark Works",
+          "detail": "The framework pairs public API performance data with company- and region-specific environmental multipliers and statistical inference of datacenter hardware, then ranks 30 models using cross-efficiency Data Envelopment Analysis (DEA)."
+        },
+        {
+          "heading": "The Scale of 772 Billion Queries",
+          "detail": "Assuming an 80%/20% split between short (0.42 Wh) and medium-length prompts, 772 billion queries equal the annual electricity of 35,000–42,000 U.S. homes, the annual drinking water of 1.2–1.4 million people, and carbon requiring a Chicago-sized forest to offset."
+        }
+      ],
+      "didYouKnow": "The most energy-intensive large language models tested use more than 29 watt-hours per long prompt—over 65 times the energy of the most efficient systems evaluated in the study.",
+      "imageCaption": "An abstract visualization of energy, water, and carbon flows connected to large-scale commercial datacenters running AI models.",
+      "imageAttribution": "Communications of the ACM · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Artificial Intelligence",
+        "Sustainability",
+        "Energy Efficiency",
+        "Data Centers",
+        "Computing"
+      ],
+      "sourceReferences": [
+        {
+          "title": "How Hungry is AI? Benchmarking the Energy, Water, and Carbon Footprint of LLM Inference",
+          "publisher": "Communications of the ACM",
+          "url": "https://doi.org/10.1145/3830021",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-31",
+      "quizQuestions": [
+        {
+          "id": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f-q1",
+          "discoveryId": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f",
+          "question": "How many state-of-the-art large language models were evaluated in the study's benchmarking framework?",
+          "options": [
+            "10",
+            "20",
+            "30",
+            "50"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The study quantified the operational environmental footprint of LLM inference across 30 state-of-the-art models in commercial datacenters."
+        },
+        {
+          "id": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f-q2",
+          "discoveryId": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f",
+          "question": "How does the energy use of the most energy-intensive models per long prompt compare to the most efficient systems?",
+          "options": [
+            "About 5 times higher",
+            "About 20 times higher",
+            "More than 65 times higher",
+            "More than 100 times higher"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The most energy-intensive models exceed 29 Wh per long prompt, which is more than 65 times that of the most efficient systems."
+        },
+        {
+          "id": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f-q3",
+          "discoveryId": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f",
+          "question": "When scaled to 772 billion queries (80% short, 20% medium), how many U.S. homes' annual electricity use does the energy demand equal?",
+          "options": [
+            "5,000–10,000 homes",
+            "35,000–42,000 homes",
+            "100,000–120,000 homes",
+            "1.2–1.4 million homes"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "At 772 billion queries with an 80%/20% short-to-medium split, annual electricity aggregates to the equivalent of 35,000–42,000 U.S. homes."
+        },
+        {
+          "id": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f-q4",
+          "discoveryId": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f",
+          "question": "What analytical method did the researchers use to rank models by performance relative to their environmental costs?",
+          "options": [
+            "Linear regression modeling",
+            "Monte Carlo simulation",
+            "Cross-efficiency Data Envelopment Analysis (DEA)",
+            "Principal component analysis"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The authors utilized cross-efficiency Data Envelopment Analysis (DEA) to rank the 30 models by performance relative to their environmental costs."
+        },
+        {
+          "id": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f-q5",
+          "discoveryId": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f",
+          "question": "What growing paradox do the study's findings highlight?",
+          "options": [
+            "Larger models are always less accurate than smaller ones",
+            "As AI becomes cheaper and faster, global adoption drives disproportionate resource consumption",
+            "Datacenters use more water in colder climates than warmer ones",
+            "Shorter prompts always consume more energy than longer prompts"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The abstract notes that as AI becomes cheaper and faster, global adoption drives disproportionate resource consumption."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-31",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "9dd35fd5c9ca2c7a43222569"
+    },
+    {
+      "id": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd",
+      "title": "A 248 keV Mystery: Could Higgsino Dark Matter Explain LUX-ZEPLIN's Unexplained Event?",
+      "categoryId": "space-astronomy",
+      "hook": "An unexplained 248 keV nuclear-recoil signal in the LUX-ZEPLIN detector has physicists considering a compelling dark matter candidate: a nearly pure Higgsino.",
+      "body": [
+        "Deep inside the LUX-ZEPLIN (LZ) experiment, researchers spotted an intriguing 248 keV nuclear-recoil event that defied easy explanation. After studying several rare background processes and potential detector effects in detail, the LZ team did not identify any of them as a likely cause for the signal. Now, a peer-reviewed paper in Physical Review Letters proposes a concrete physics explanation: Higgsino dark matter.",
+        "In this interpretation, a nearly pure Higgsino naturally gives rise to inelastic dark matter. Instead of behaving as a single, simple particle, it involves two nearly degenerate neutral Majorana states separated by a tiny mass splitting, denoted as δ. When these states interact through an off-diagonal Z coupling, they can produce the kind of nuclear recoil observed by the detector.",
+        "What makes the Higgsino hypothesis especially notable is its built-in predictive power. In many dark matter models, the scattering rate between dark matter and ordinary atomic nuclei is treated as a flexible free parameter. Here, however, the very same electroweak interaction that drives the off-diagonal Z coupling also fixes the inelastic Higgsino-nucleon scattering cross section directly.",
+        "By comparing this framework against the detector data, the authors show that Higgsino inelastic dark matter is compatible with the 248 keV LZ result for Higgsino masses in the TeV range and higher, provided the mass splitting is roughly 370 keV. While a single event does not settle the nature of dark matter, it offers physicists a sharply defined target for future investigation."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Closer Look: Inelastic Dark Matter",
+          "detail": "In this model, a nearly pure Higgsino forms two nearly degenerate neutral Majorana states separated by a mass splitting δ of around 370 keV, interacting via an off-diagonal Z coupling."
+        },
+        {
+          "heading": "Closer Look: A Fixed Scattering Rate",
+          "detail": "Because the electroweak interaction dictates both the coupling and the scattering process, the inelastic Higgsino-nucleon scattering cross section is fixed rather than left as a free parameter."
+        }
+      ],
+      "didYouKnow": "The LUX-ZEPLIN collaboration examined several rare background processes and detector effects in detail before reporting that none were a likely explanation for the 248 keV nuclear-recoil event.",
+      "imageCaption": "An artistic visualization of a nuclear-recoil interaction, inspired by the unexplained 248 keV event reported by the LUX-ZEPLIN experiment.",
+      "imageAttribution": "Physical Review Letters · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Dark Matter",
+        "Higgsino",
+        "LUX-ZEPLIN",
+        "Particle Physics",
+        "Astrophysics"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Higgsino Dark Matter Interpretation of the LUX-ZEPLIN 248 keV Nuclear-Recoil Event",
+          "publisher": "Physical Review Letters",
+          "url": "https://doi.org/10.1103/4121-2r9z",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-31",
+      "quizQuestions": [
+        {
+          "id": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd-q1",
+          "discoveryId": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd",
+          "question": "What energy was recorded for the unexplained nuclear-recoil event reported by the LUX-ZEPLIN experiment?",
+          "options": [
+            "125 keV",
+            "248 keV",
+            "370 keV",
+            "511 keV"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The LUX-ZEPLIN experiment reported an unexplained 248 keV nuclear-recoil event of interest."
+        },
+        {
+          "id": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd-q2",
+          "discoveryId": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd",
+          "question": "Which dark matter candidate do the Physical Review Letters authors propose to explain the LZ event?",
+          "options": [
+            "Axions",
+            "Sterile neutrinos",
+            "Higgsino dark matter",
+            "Primordial black holes"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The paper proposes Higgsino dark matter as a potential interpretation of the 248 keV nuclear-recoil event."
+        },
+        {
+          "id": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd-q3",
+          "discoveryId": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd",
+          "question": "How does a nearly pure Higgsino realize inelastic dark matter in this model?",
+          "options": [
+            "Through the off-diagonal Z coupling of two nearly degenerate neutral Majorana states",
+            "Through gravitational lensing around dense atomic nuclei",
+            "Through the decay of charged Higgs bosons into photons",
+            "Through a free-parameter interaction unrelated to electroweak physics"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "A nearly pure Higgsino naturally realizes inelastic dark matter through the off-diagonal Z coupling of two nearly degenerate neutral Majorana states separated by a mass splitting δ."
+        },
+        {
+          "id": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd-q4",
+          "discoveryId": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd",
+          "question": "What mass splitting between the two neutral Majorana states is compatible with the LZ result?",
+          "options": [
+            "About 125 keV",
+            "About 248 keV",
+            "About 370 keV",
+            "About 1 TeV"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The authors show compatibility with the LZ result for TeV Higgsino masses and higher when taking mass splittings around 370 keV."
+        },
+        {
+          "id": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd-q5",
+          "discoveryId": "daily-20261231-a-248-kev-mystery-could-higgsino-e0f7dd",
+          "question": "Why is the inelastic Higgsino-nucleon scattering cross section not a free parameter in this interpretation?",
+          "options": [
+            "It is fixed by the same electroweak interaction",
+            "It is directly measured from the cosmic microwave background",
+            "It is assumed to be zero in the detector",
+            "It is set by the rare background processes in LZ"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The same electroweak interaction fixes the inelastic Higgsino-nucleon scattering cross section, rather than leaving it as a free parameter."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-31",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "e0f7dd469426acf49e9f39d7"
+    },
+    {
+      "id": "daily-20261231-a-century-of-duality-how-quantum-5231cb",
+      "title": "A Century of Duality: How Quantum Mechanics Split Into Waves and Matrices",
+      "categoryId": "history-science",
+      "hook": "One hundred years after mature quantum mechanics took shape, a new preprint retraces how wave-particle duality gave rise to two competing mathematical worlds—and a lasting mystery about the observer.",
+      "body": [
+        "To mark the centenary of mature quantum mechanics, an author posting on arXiv retraces the conceptual thread that has shadowed the theory from its earliest days: duality. The journey begins with Planck's quantum hypothesis and the puzzling idea of wave-particle duality, which forced physicists to rethink the very nature of matter and energy. As this historical account explains, those early puzzles did not immediately yield a single, unified framework.",
+        "Instead, they branched into two distinct formulations of the new mechanics. Heisenberg developed matrix mechanics, while Schrödinger pursued wave mechanics. In the preprint, particular attention is paid to how Schrödinger reached his equation by drawing an analogy between wave optics and geometrical optics—a line of reasoning that bridged familiar classical ideas about light with the unfamiliar quantum realm.",
+        "Yet even after the mathematics arrived, the dualities did not fade away. The paper concludes by examining the interpretational challenges that continue to accompany quantum mechanics. Chief among them is another fundamental divide: the duality arising from the distinction between the observer and the observed. As this preliminary review suggests, a century into the theory's history, grappling with these twin perspectives remains central to understanding the quantum world."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Two Paths to Quantum Mechanics",
+          "detail": "Following Planck's quantum hypothesis and wave-particle duality, physicists arrived at two distinct formulations: Heisenberg's matrix mechanics and Schrödinger's wave mechanics."
+        },
+        {
+          "heading": "The Optics Analogy",
+          "detail": "The reasoning that led to the Schrödinger equation drew heavily on an analogy between wave optics and geometrical optics."
+        }
+      ],
+      "didYouKnow": "Wave-particle duality is not the only divide in quantum mechanics; the theory also confronts a duality arising from the distinction between the observer and the observed.",
+      "imageCaption": "An illustration representing the dualities of quantum mechanics, from Heisenberg's matrix mechanics and Schrödinger's wave mechanics to the divide between observer and observed.",
+      "imageAttribution": "arXiv (physics.pop-ph) · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Quantum Mechanics",
+        "History of Science",
+        "Wave-Particle Duality",
+        "Heisenberg",
+        "Schrödinger"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Dualities of Wave-Particle Duality, or 100 Years of (Mature) Quantum Mechanics",
+          "publisher": "arXiv (physics.pop-ph)",
+          "url": "https://arxiv.org/abs/2612.45219v1",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2026-12-31",
+      "quizQuestions": [
+        {
+          "id": "daily-20261231-a-century-of-duality-how-quantum-5231cb-q1",
+          "discoveryId": "daily-20261231-a-century-of-duality-how-quantum-5231cb",
+          "question": "What milestone does the arXiv preprint use as an opportunity to examine duality in quantum mechanics?",
+          "options": [
+            "The centenary of mature quantum mechanics",
+            "The 50th anniversary of matrix mechanics",
+            "The bicentenary of geometrical optics",
+            "The first observation of wave-particle duality"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The preprint frames its discussion around the centenary (100 years) of mature quantum mechanics."
+        },
+        {
+          "id": "daily-20261231-a-century-of-duality-how-quantum-5231cb-q2",
+          "discoveryId": "daily-20261231-a-century-of-duality-how-quantum-5231cb",
+          "question": "Which two distinct formulations of the new mechanics are traced in the preprint?",
+          "options": [
+            "Classical mechanics and wave optics",
+            "Heisenberg's matrix mechanics and Schrödinger's wave mechanics",
+            "Planck's quantum hypothesis and geometrical optics",
+            "Observer mechanics and particle optics"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The source explicitly traces the path to two distinct approaches: Heisenberg's matrix mechanics and Schrödinger's wave mechanics."
+        },
+        {
+          "id": "daily-20261231-a-century-of-duality-how-quantum-5231cb-q3",
+          "discoveryId": "daily-20261231-a-century-of-duality-how-quantum-5231cb",
+          "question": "According to the summary, which analogy played a key role in the reasoning that led to the Schrödinger equation?",
+          "options": [
+            "The analogy between matrices and waves",
+            "The analogy between the observer and the observed",
+            "The analogy between wave optics and geometrical optics",
+            "The analogy between heat and light"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The author pays particular attention to the analogy between wave optics and geometrical optics and its role in leading to the Schrödinger equation."
+        },
+        {
+          "id": "daily-20261231-a-century-of-duality-how-quantum-5231cb-q4",
+          "discoveryId": "daily-20261231-a-century-of-duality-how-quantum-5231cb",
+          "question": "Which early concept does the preprint identify as the starting point on the path to matrix and wave mechanics?",
+          "options": [
+            "Planck's quantum hypothesis",
+            "Heisenberg's uncertainty principle",
+            "The observer-observed divide",
+            "Mature quantum field theory"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The preprint retraces the path starting from Planck's quantum hypothesis and wave-particle duality."
+        },
+        {
+          "id": "daily-20261231-a-century-of-duality-how-quantum-5231cb-q5",
+          "discoveryId": "daily-20261231-a-century-of-duality-how-quantum-5231cb",
+          "question": "Which interpretational challenge does the preprint emphasize in its final focus?",
+          "options": [
+            "The cost of quantum experiments",
+            "The duality between the observer and the observed",
+            "The mathematical error in matrix mechanics",
+            "The rejection of Planck's hypothesis"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The preprint concludes by focusing on interpretational challenges, with particular emphasis on the duality arising from the distinction between the observer and the observed."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2026-12-31",
+      "sourceType": "preprint",
+      "canonicalSourceHash": "5231cb1ffbc185251ef6ee66"
+    },
     {
       "id": "daily-20261230-einstein-passes-again-91-cosmic--c05d28",
       "title": "Einstein Passes Again: 91 Cosmic Collisions Test General Relativity",
