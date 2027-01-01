@@ -1,7 +1,358 @@
 {
   "packName": "Curiosity Daily Science Discoveries",
-  "version": "2026-12-31",
+  "version": "2027-01-01",
   "discoveries": [
+    {
+      "id": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21",
+      "title": "Using the Sun's Gravity to Corner Elusive Dark Matter",
+      "categoryId": "physics-chemistry",
+      "hook": "Scientists have turned our Sun into a giant cosmic trap, narrowing down where a leading dark matter candidate can hide.",
+      "body": [
+        "Higgsino dark matter is widely considered one of the most convincing candidates for the invisible mass holding the universe together. In a specific 'quasi-Dirac' scenario, this particle consists of two Majorana components separated by a tiny mass splitting on the order of a few megaelectronvolts (MeV) or less. Because direct detection on Earth can be tricky, a peer-reviewed study in Physical Review Letters looks to the Sun for answers.",
+        "The Sun's immense gravitational pull acts as a natural dark matter accelerator. As Higgsino particles fall into the Sun, they speed up to roughly 1,400 kilometers per second in the solar core. At those extreme speeds, the particles can undergo inelastic scattering off heavy elements inside the Sun. This collision drains enough energy from the particles to trap them onto solar-bound trajectories, effectively turning the Sun into a dense dark matter reservoir.",
+        "Once trapped inside the Sun, these dark matter particles would eventually collide and annihilate each other into W and Z bosons, producing a steady stream of high-energy neutrinos that could escape the star. Researchers calculated this expected neutrino flux for the cosmologically preferred Higgsino mass of about 1.08 teraelectronvolts (TeV), leaving the mass splitting between its components as an open variable.",
+        "Comparing those predictions against the IceCube experiment's observations—which found no high-energy neutrinos coming from the Sun—yielded a strict new limit. The mass splitting must be greater than 566 kiloelectronvolts (keV). This robust constraint rules out a recent interpretation of a signal seen by the LZ experiment as endothermic inelastic scattering of Higgsino dark matter off xenon nuclei."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Solar Acceleration",
+          "detail": "The Sun's strong gravity accelerates incoming dark matter particles up to approximately 1,400 km/s in the solar core, enabling inelastic scattering off heavy elements."
+        },
+        {
+          "heading": "The Mass Splitting Limit",
+          "detail": "By confronting theoretical predictions with IceCube's nonobservation of high-energy solar neutrinos, researchers established a robust lower limit of δ > 566 keV for the Higgsino mass splitting."
+        }
+      ],
+      "didYouKnow": "If trapped inside the Sun, Higgsino dark matter particles with a mass of about 1.08 TeV would annihilate into W+W− and ZZ pairs, sending high-energy neutrinos toward Earth.",
+      "imageCaption": "An illustration of the Sun's immense gravity pulling in and trapping dark matter particles in its core, where they could annihilate into detectable neutrinos.",
+      "imageAttribution": "Physical Review Letters · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "dark matter",
+        "Higgsino",
+        "IceCube",
+        "neutrinos",
+        "astrophysics"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Strong Constraints on Higgsino Dark Matter from Solar Capture",
+          "publisher": "Physical Review Letters",
+          "url": "https://doi.org/10.1103/frdg-r6p9",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2027-01-01",
+      "quizQuestions": [
+        {
+          "id": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21-q1",
+          "discoveryId": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21",
+          "question": "How fast can Higgsino dark matter particles accelerate in the solar core due to the Sun's gravity?",
+          "options": [
+            "Up to about 140 km/s",
+            "Up to about 1,400 km/s",
+            "Up to about 14,000 km/s",
+            "Up to the speed of light"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The study notes that the strong gravitational pull of the Sun accelerates dark matter particles up to approximately 1,400 km/s in the solar core."
+        },
+        {
+          "id": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21-q2",
+          "discoveryId": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21",
+          "question": "What allows Higgsino dark matter particles to be captured onto solar-bound trajectories?",
+          "options": [
+            "Elastic scattering on hydrogen atoms",
+            "Magnetic trapping in sunspots",
+            "Inelastic scattering on heavy elements",
+            "Fusion inside the solar core"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The high speeds achieved in the solar core allow for inelastic scattering on heavy elements, which leads to very effective capture onto solar-bound trajectories."
+        },
+        {
+          "id": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21-q3",
+          "discoveryId": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21",
+          "question": "Which experiment's nonobservation of high-energy solar neutrinos was used to constrain the Higgsino mass splitting?",
+          "options": [
+            "The LZ experiment",
+            "The IceCube experiment",
+            "The Large Hadron Collider",
+            "Super-Kamiokande"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Researchers confronted their expected neutrino flux with the nonobservation of high-energy neutrinos from the Sun by the IceCube experiment."
+        },
+        {
+          "id": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21-q4",
+          "discoveryId": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21",
+          "question": "What robust lower limit did the researchers establish for the mass splitting (δ) between the two Majorana components?",
+          "options": [
+            "δ > 1.08 TeV",
+            "δ > 1,400 keV",
+            "δ > 566 keV",
+            "δ > 566 MeV"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "By evaluating the expected neutrino flux for a Higgsino mass of about 1.08 TeV against IceCube data, the authors obtained a robust limit of δ > 566 keV."
+        },
+        {
+          "id": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21-q5",
+          "discoveryId": "daily-20270101-using-the-sun-s-gravity-to-corne-c52f21",
+          "question": "What recent experimental interpretation is excluded by these new solar capture limits?",
+          "options": [
+            "The LZ event as endothermic inelastic scattering on xenon nuclei",
+            "The IceCube event as solar neutrino oscillation",
+            "The detection of Higgsino dark matter in the Large Hadron Collider",
+            "The annihilation of dark matter into photons in the solar corona"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The study explicitly states that these limits exclude the interpretation of the recent LZ event in terms of endothermic inelastic scattering of Higgsino dark matter on xenon nuclei."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2027-01-01",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "c52f218387f301323d3e9ec5"
+    },
+    {
+      "id": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70",
+      "title": "Dense Gas Envelopes Shape the Mysterious 'Little Red Dots'",
+      "categoryId": "space-astronomy",
+      "hook": "New JWST spectral analysis reveals that the strange light signatures of compact, early-universe objects may be sculpted by thick, shifting shrouds of gas rather than sheer black hole heft.",
+      "body": [
+        "Since the James Webb Space Telescope began peering into the distant cosmos, astronomers have spotted an abundance of compact objects nicknamed 'little red dots.' They display the broad Balmer emission lines typical of active galactic nuclei, yet they remain unusually weak in X-ray and infrared light. To uncover what drives these puzzling features, researchers published an empirical analysis in Astronomy and Astrophysics examining 18 sources selected for their high-quality broad H-alpha spectra.",
+        "The team found that H-alpha line profiles shift systematically with the strength of the Balmer break. Sources with bluer ultraviolet-to-optical colors show a narrow core profile, redder sources with Balmer breaks display a blue-shifted absorption feature known as a P Cygni shape, and the reddest objects exhibit absorption-dominated cores. Across the board, the lines feature symmetric exponential wings that grow more dominant and slightly broader in redder sources. Roughly 60 percent of the sample shows Balmer absorption, with H-beta absorbing more strongly than H-alpha.",
+        "Drawing analogies with stellar phenomena, the researchers interpret these patterns as radiative processes shaped by the optical depth, ionization state, and column density of a clumpy, partially ionized gas envelope. They also report a tentative link between absorber velocity and Balmer break strength: the densest absorbers appear to be inflowing, while bluer sources drive faster outflows. This points to viewing-angle or evolutionary effects in which optically thick gas flows inward, as expected in models of super-Eddington accretion, while the central engine more easily pushes outflows through lower-density paths.",
+        "Crucially, viewing these Balmer line profiles as tracers of gas properties rather than pure dynamical broadening helps ease a major cosmic puzzle. It resolves tensions surrounding the unusually high black hole masses inferred from standard virial calibrations, painting a richer picture of the complex gas environment wrapping around the hot central engine."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Closer Look: Reading the Line Profiles",
+          "detail": "The H-alpha profiles vary neatly with color and Balmer break strength: narrow cores in blue sources, blue-shifted P Cygni absorption in redder sources, and absorption-dominated cores in the reddest objects."
+        },
+        {
+          "heading": "Closer Look: Rethinking Black Hole Masses",
+          "detail": "Because the broad Balmer lines are shaped by dense, partially ionized gas envelopes rather than solely by dynamical broadening, standard virial calibrations may overestimate the masses of the central black holes."
+        }
+      ],
+      "didYouKnow": "Roughly 60 percent of the 18 little red dots analyzed in the study show Balmer absorption, with the H-beta line exhibiting stronger absorption than H-alpha.",
+      "imageCaption": "An artist's concept of a compact central engine surrounded by a clumpy, partially ionized gas envelope where dense material flows inward and faster outflows escape through lower-density regions.",
+      "imageAttribution": "Astronomy and Astrophysics · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "JWST",
+        "little red dots",
+        "active galactic nuclei",
+        "spectroscopy",
+        "black holes"
+      ],
+      "sourceReferences": [
+        {
+          "title": "The engine and its flows: Little red dot spectra are shaped by the column densities of their gas envelopes",
+          "publisher": "Astronomy and Astrophysics",
+          "url": "https://doi.org/10.1051/0004-6361/202659938",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2027-01-01",
+      "quizQuestions": [
+        {
+          "id": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70-q1",
+          "discoveryId": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70",
+          "question": "How do little red dots differ from typical active galactic nuclei despite sharing broad Balmer emission lines?",
+          "options": [
+            "They are unusually weak in X-ray and infrared light.",
+            "They only emit light in radio wavelengths.",
+            "They lack any detectable hydrogen gas.",
+            "They are found exclusively in the local Milky Way."
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The study notes that while little red dots share broad Balmer lines with active galactic nuclei, they are unusually X-ray and infrared weak."
+        },
+        {
+          "id": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70-q2",
+          "discoveryId": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70",
+          "question": "What kind of H-alpha line profile do the reddest sources with strong Balmer breaks display?",
+          "options": [
+            "Narrow core profiles with no wings",
+            "Absorption-dominated cores",
+            "Double-peaked emission with no absorption",
+            "Completely flat, featureless spectra"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "In the sample, blue sources show narrow cores, redder sources show blue-shifted P Cygni absorption, and the reddest sources display absorption-dominated cores."
+        },
+        {
+          "id": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70-q3",
+          "discoveryId": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70",
+          "question": "Approximately what percentage of the 18 analyzed sources show Balmer absorption?",
+          "options": [
+            "10 percent",
+            "30 percent",
+            "60 percent",
+            "95 percent"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The analysis found Balmer absorption present in roughly 60 percent of the sample, with H-beta showing stronger absorption than H-alpha."
+        },
+        {
+          "id": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70-q4",
+          "discoveryId": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70",
+          "question": "What tentative relationship did the researchers find between absorber velocity and Balmer break strength?",
+          "options": [
+            "The densest absorbers are inflowing, while bluer sources have faster outflows.",
+            "The densest absorbers are outflowing at near light speed.",
+            "Bluer sources have no gas motion at all.",
+            "Outflow velocity decreases as column density drops."
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The study unveiled a tentative correlation where the densest absorbers appear to be inflowing and bluer sources drive faster outflows through lower column densities."
+        },
+        {
+          "id": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70-q5",
+          "discoveryId": "daily-20270101-dense-gas-envelopes-shape-the-my-81ce70",
+          "question": "How does this new interpretation of Balmer line profiles affect estimates of black hole masses in little red dots?",
+          "options": [
+            "It proves they contain no black holes at all.",
+            "It suggests black holes are much larger than previously thought.",
+            "It helps resolve tensions associated with high inferred black hole masses from standard virial calibrations.",
+            "It confirms that only dynamical broadening shapes the spectra."
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Interpreting Balmer line profiles as tracing gas properties rather than purely dynamical broadening helps resolve tensions over the high black hole masses inferred from standard virial calibrations."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2027-01-01",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "81ce70dad95d7f2f08bbcb29"
+    },
+    {
+      "id": "daily-20270101-seeing-around-the-corner-how-sim-a55f22",
+      "title": "Seeing Around the Corner: How Simulation-Grounded Foresight Helps Humans Oversee AI Agents",
+      "categoryId": "tech-inventions",
+      "hook": "A simple 'approve' button isn't enough when an AI agent can take irreversible actions. A new preprint explores how previewing downstream consequences helps people decide when to trust—and when to override—autonomous systems.",
+      "body": [
+        "Artificial intelligence is moving beyond giving advice. Today, large language model (LLM) agents can act on people's behalf through multi-step workflows, using external tools to get things done. When those actions are consequential or irreversible, human approval is essential—yet a simple click of 'approve' rarely equals meaningful oversight. Users are often shown an agent's proposal with no clear picture of what happens next.",
+        "Under uncertainty, people are forced to mentally simulate how a proposed action might unfold and what alternative choices could achieve. That heavy burden can encourage blind deference to imperfect AI agents. In a preliminary preprint posted on arXiv, researchers introduce Forescape, a pluggable decision-support layer designed to bridge this gap by offering simulation-grounded foresight before a user commits to a decision.",
+        "To test the idea, the authors report an empirical study with 281 participants. They compared showing proposed actions alone against four different foresight presentations that varied whether utility and rationale information were included. According to the preprint, providing foresight significantly improved both human-agent team performance and reliance calibration—helping users better judge when to trust the agent and when to step in.",
+        "In exploratory analyses, utility information in particular improved users' ability to make a correct override when an agent's proposal fell short. While these findings remain preliminary, the authors suggest that operationalizing calibrated reliance within agentic workflows can guide the design and evaluation of more effective human oversight as AI systems take on greater autonomy."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "What Is Forescape?",
+          "detail": "Forescape is a pluggable decision-support layer introduced in the preprint that supplies simulation-grounded foresight, enabling consequence-informed decision making before humans approve an AI agent's action."
+        },
+        {
+          "heading": "Inside the Study",
+          "detail": "The authors evaluated N=281 participants, comparing proposed actions shown alone against four foresight presentations that varied the presence of utility and rationale information."
+        }
+      ],
+      "didYouKnow": "Without information about downstream consequences, humans reviewing AI agent proposals must mentally simulate future outcomes and alternatives—a challenge that can push them toward deferring to imperfect agents.",
+      "imageCaption": "Conceptual illustration of a human reviewing simulated future outcomes before approving an AI agent's multi-step action.",
+      "imageAttribution": "arXiv (cs.AI) · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "AI Agents",
+        "Human-AI Collaboration",
+        "Decision Support",
+        "Large Language Models",
+        "Technology"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+          "publisher": "arXiv (cs.AI)",
+          "url": "https://arxiv.org/abs/2612.50913v1",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2027-01-01",
+      "quizQuestions": [
+        {
+          "id": "daily-20270101-seeing-around-the-corner-how-sim-a55f22-q1",
+          "discoveryId": "daily-20270101-seeing-around-the-corner-how-sim-a55f22",
+          "question": "Why does the preprint argue that human approval alone does not guarantee meaningful oversight of LLM agents?",
+          "options": [
+            "Users often see agent proposals without information about downstream consequences.",
+            "LLM agents cannot execute multi-step workflows with external tools.",
+            "Human users are always slower than AI agents at approving actions.",
+            "Agents automatically override human approval during irreversible tasks."
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The authors note that approval alone is insufficient because users frequently view proposed actions without information about the downstream consequences of those actions."
+        },
+        {
+          "id": "daily-20270101-seeing-around-the-corner-how-sim-a55f22-q2",
+          "discoveryId": "daily-20270101-seeing-around-the-corner-how-sim-a55f22",
+          "question": "What is Forescape, as introduced by the authors?",
+          "options": [
+            "A new large language model trained exclusively for coding",
+            "A pluggable decision-support layer providing simulation-grounded foresight",
+            "An automated tool that removes the need for human oversight",
+            "A hardware accelerator for multi-step AI workflows"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Forescape is described as a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making."
+        },
+        {
+          "id": "daily-20270101-seeing-around-the-corner-how-sim-a55f22-q3",
+          "discoveryId": "daily-20270101-seeing-around-the-corner-how-sim-a55f22",
+          "question": "How many participants were included in the empirical study reported in the preprint?",
+          "options": [
+            "81",
+            "182",
+            "281",
+            "421"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The abstract explicitly reports an empirical study with N=281 participants."
+        },
+        {
+          "id": "daily-20270101-seeing-around-the-corner-how-sim-a55f22-q4",
+          "discoveryId": "daily-20270101-seeing-around-the-corner-how-sim-a55f22",
+          "question": "What did the study compare against showing proposed agent actions alone?",
+          "options": [
+            "Two automated approval systems with no human involvement",
+            "Four foresight presentations varying the presence of utility and rationale information",
+            "Five different LLM architectures competing in real time",
+            "A single text summary without any simulated outcomes"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The empirical study compared actions alone with four foresight presentations that varied whether utility and rationale information were included."
+        },
+        {
+          "id": "daily-20270101-seeing-around-the-corner-how-sim-a55f22-q5",
+          "discoveryId": "daily-20270101-seeing-around-the-corner-how-sim-a55f22",
+          "question": "According to the exploratory analyses, which element improved users' correct override of imperfect agent proposals?",
+          "options": [
+            "Removing all explanations from the interface",
+            "Delaying the approval button by thirty seconds",
+            "Utility information",
+            "Allowing the agent to run without tool-use capabilities"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The preprint reports that in exploratory analyses, utility information improved correct override."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2027-01-01",
+      "sourceType": "preprint",
+      "canonicalSourceHash": "a55f22278b2da4d10243f4fa"
+    },
     {
       "id": "daily-20261231-how-hungry-is-ai-measuring-the-h-9dd35f",
       "title": "How Hungry Is AI? Measuring the Hidden Footprint of Every Prompt",
