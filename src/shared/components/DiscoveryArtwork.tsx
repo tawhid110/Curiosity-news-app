@@ -25,6 +25,11 @@ export const DiscoveryArtwork: React.FC<DiscoveryArtworkProps> = ({
 }) => {
   const validUrl = isValidImageUrl(discovery.imageUrl) ? discovery.imageUrl : null;
   const isLocalAsset = Boolean(validUrl && validUrl.startsWith('/'));
+  const imageSrc = validUrl
+    ? validUrl.startsWith('/')
+      ? `${import.meta.env.BASE_URL}${validUrl.slice(1)}`
+      : validUrl
+    : undefined;
   const cachedStatus = validUrl ? getCachedImageStatus(validUrl) : undefined;
   const imgRef = useRef<HTMLImageElement | null>(null);
 
@@ -90,7 +95,7 @@ export const DiscoveryArtwork: React.FC<DiscoveryArtworkProps> = ({
       {validUrl && status !== 'failed' && (
         <img
           ref={imgRef}
-          src={validUrl}
+          src={imageSrc}
           alt={discovery.imageCaption || discovery.title}
           referrerPolicy="no-referrer"
           decoding={isLocalAsset ? 'sync' : 'async'}

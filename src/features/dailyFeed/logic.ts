@@ -3,7 +3,7 @@ import { DailyFeedMeta, Discovery } from '../../shared/types/domain';
 import { analyzeContentPack } from '../settings';
 import { DailyFeedSyncResult, DailyFeedValidationSummary } from './types';
 
-export const DEFAULT_DAILY_FEED_URL = '/feeds/daily-discoveries.json';
+export const DEFAULT_DAILY_FEED_URL = `${import.meta.env?.BASE_URL ?? '/'}feeds/daily-discoveries.json`;
 export const SYNC_INTERVAL_MS = 6 * 60 * 60 * 1000; // 6 hours
 
 export function resolveFeedUrl(customFeedUrl?: string): string {
