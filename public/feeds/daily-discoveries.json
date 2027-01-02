@@ -1,7 +1,357 @@
 {
   "packName": "Curiosity Daily Science Discoveries",
-  "version": "2027-01-01",
+  "version": "2027-01-02",
   "discoveries": [
+    {
+      "id": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11",
+      "title": "A New Dark Matter Model Could Explain a Puzzling LUX-ZEPLIN Signal",
+      "categoryId": "space-astronomy",
+      "hook": "A peer-reviewed framework published in Physical Review Letters proposes a way to account for a high-energy recoil event reported by LUX-ZEPLIN without violating other key experimental limits.",
+      "body": [
+        "In the ongoing search for dark matter, physicists have long looked for theoretical models that can explain intriguing detector signals while still passing strict observational tests. A new study published in Physical Review Letters introduces a compelling candidate called the HC-MDM model, which extends minimal dark matter to include both a Majorana and a Dirac multiplet coupled through the Higgs boson.",
+        "According to the authors, this predictive framework exhibits a striking structural feature in certain limits: both the mass splitting and the inelastic interaction become independent of the particle representation. In contrast, the thermal-relic masses remain dependent on that representation, allowing the theory to tie together different physical properties in a controlled way.",
+        "Crucially, the researchers show that the HC-MDM model can account for the high-energy recoil event recently reported by the LUX-ZEPLIN (LZ) experiment. At the same time, the model successfully respects thermal-relic, elastic-scattering, and solar-capture constraints—a rare balancing act in dark matter physics.",
+        "This combination sets the proposal apart from two common alternatives. As the paper notes, generic inelastic dark matter models do not connect all of these experimental tests together, while generic Higgsino models fail to survive them. By bridging those gaps, the HC-MDM framework offers a focused path forward for interpreting electroweak dark matter signatures."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Inside the HC-MDM Model",
+          "detail": "The HC-MDM framework extends minimal dark matter by adding a Majorana multiplet and a Dirac multiplet that are coupled through the Higgs."
+        },
+        {
+          "heading": "Passing Multiple Experimental Tests",
+          "detail": "Beyond accounting for the LUX-ZEPLIN high-energy recoil event, the model simultaneously respects thermal-relic, elastic-scattering, and solar-capture constraints."
+        }
+      ],
+      "didYouKnow": "In certain limits of the HC-MDM model, the mass splitting and inelastic interaction are independent of the representation, even though the thermal-relic masses still depend on it.",
+      "imageCaption": "An artistic visualization of electroweak dark matter interactions inspired by the HC-MDM framework and high-energy recoil detection.",
+      "imageAttribution": "Physical Review Letters · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Advanced",
+      "tags": [
+        "dark matter",
+        "LUX-ZEPLIN",
+        "particle physics",
+        "Higgs boson",
+        "astrophysics"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Inelastic Signatures of Electroweak Dark Matter",
+          "publisher": "Physical Review Letters",
+          "url": "https://doi.org/10.1103/yw24-xqlk",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2027-01-02",
+      "quizQuestions": [
+        {
+          "id": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11-q1",
+          "discoveryId": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11",
+          "question": "What does the HC-MDM model add to minimal dark matter?",
+          "options": [
+            "A Majorana multiplet and a Dirac multiplet coupled through the Higgs",
+            "A pair of photons coupled through gravity",
+            "A single neutral scalar particle with no interactions",
+            "A heavy quark coupled directly to the Sun"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The study defines the HC-MDM model as minimal dark matter extended to include a Majorana and a Dirac multiplet coupled through the Higgs."
+        },
+        {
+          "id": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11-q2",
+          "discoveryId": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11",
+          "question": "Which experimental observation can the HC-MDM model account for, according to the paper?",
+          "options": [
+            "A supernova neutrino burst",
+            "A high-energy recoil event recently reported by LUX-ZEPLIN (LZ)",
+            "A gravitational wave merger detected by LIGO",
+            "A new cosmic microwave background anomaly"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The authors show that the HC-MDM model can account for the high-energy recoil event recently reported by LUX-ZEPLIN (LZ)."
+        },
+        {
+          "id": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11-q3",
+          "discoveryId": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11",
+          "question": "In certain limits of the HC-MDM model, which properties are representation independent?",
+          "options": [
+            "Only the thermal-relic masses",
+            "The mass splitting and the thermal-relic masses",
+            "The mass splitting and the inelastic interaction",
+            "The elastic-scattering and solar-capture constraints"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "In certain limits of the model, the mass splitting and the inelastic interaction are representation independent, while the thermal-relic masses are representation dependent."
+        },
+        {
+          "id": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11-q4",
+          "discoveryId": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11",
+          "question": "Which set of constraints does the HC-MDM model respect?",
+          "options": [
+            "Thermal-relic, elastic-scattering, and solar-capture constraints",
+            "Only solar-capture constraints",
+            "Only elastic-scattering constraints",
+            "None of the existing experimental constraints"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "The paper reports that the HC-MDM model respects thermal-relic, elastic-scattering, and solar-capture constraints."
+        },
+        {
+          "id": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11-q5",
+          "discoveryId": "daily-20270102-a-new-dark-matter-model-could-ex-c20a11",
+          "question": "How does the HC-MDM model compare with generic inelastic dark matter models and generic Higgsino models?",
+          "options": [
+            "Generic inelastic models survive all tests, while HC-MDM does not",
+            "Generic Higgsino models connect all tests, while HC-MDM only fits LUX-ZEPLIN",
+            "Generic inelastic models do not connect all these tests, and generic Higgsino models do not survive them",
+            "All three models make identical predictions for every test"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The authors explicitly contrast their model by noting that generic inelastic DM models do not connect all these tests and generic Higgsino models do not survive them."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2027-01-02",
+      "sourceType": "peer-reviewed",
+      "canonicalSourceHash": "c20a110b8eb57c1bb9633620"
+    },
+    {
+      "id": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2",
+      "title": "Baguette vs. Naan: The Surprisingly Serious Physics of Flying Bread",
+      "categoryId": "physics-chemistry",
+      "hook": "If you hurl a slender baguette and a disc-shaped naan at the exact same speed and angle, which baked good goes farther? A playful physics preprint says spin—and how you model it—makes all the difference.",
+      "body": [
+        "In a preliminary study comparing slender and disc-shaped projectiles, the authors simulated throwing a baguette and a naan with identical, randomly varied velocities and directions. They tested two approaches built on the same force coefficients: a reduced model restricted to in-plane pitch where spin only dampens pitching torque, and a full six-degree-of-freedom rigid-body model. At a mean launch speed of 25 m/s and an elevation of 38 degrees, both models agreed on a tip-first baguette, predicting median ranges of 26.7 and 26.6 m. For a naan spinning at 7 rev/s with the pitching moment of a Frisbee, however, the reduced model predicted 14.8 m while the full model predicted 29.2 m. In the simpler model the pitching moment tumbles the disc, whereas in the full model it makes the spin axis precess slowly.",
+        "With that full model, launch angle heavily shapes the outcome. At 14 degrees, the spinning naan achieved a median range of 34.0 m compared to 23.1 m for the baguette, winning 95% of paired throws. The naan kept the majority up to about 41 degrees, though without spin it rarely won. That low-angle ranking held steady under 25% swings in the force coefficients and across three alternative pitching moments, whereas at 38 degrees the winner could reverse.",
+        "Flipping the baguette end over end narrowed its range distribution compared to a tip-first throw, but yielded a shorter median distance for every rotation axis sampled. The authors also checked their simulations against outdoor throws, where hardened naans released near 10 degrees flew 40 to 60 m or more and baguettes released near 40 degrees reached at most 25 to 30 m. While launch velocity and spin were not measured outdoors, the full model reproduces those distances at plausible speeds—leaving the naan's true pitching moment as the main remaining unknown."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Why the Two Models Disagreed",
+          "detail": "For a spinning naan at 38 degrees, the reduced model predicted only 14.8 m because pitching torque tumbled the disc, while the full six-degree-of-freedom model predicted 29.2 m because the same torque caused slow precession of the spin axis."
+        },
+        {
+          "heading": "Spin vs. Tumble",
+          "detail": "Without spin, a naan rarely beats a baguette. Meanwhile, rotating a baguette end over end creates a narrower range spread than throwing it tip-first, but results in a shorter median range for every sampled rotation axis."
+        }
+      ],
+      "didYouKnow": "At a low launch angle of 14 degrees, the full rigid-body model found that a spinning naan out-threw a baguette in 95% of paired launches, with median distances of 34.0 m versus 23.1 m.",
+      "imageCaption": "An illustrative comparison of how a spinning disc-shaped naan and a slender baguette behave differently in flight depending on launch angle and spin.",
+      "imageAttribution": "arXiv (physics.pop-ph) · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Beginner",
+      "tags": [
+        "Aerodynamics",
+        "Flight Dynamics",
+        "Spin",
+        "Physics",
+        "Preprint"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Stochastic flight dynamics of slender and disc-shaped projectiles: A baguette versus naan throw-off",
+          "publisher": "arXiv (physics.pop-ph)",
+          "url": "https://arxiv.org/abs/2612.42734v1",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2027-01-02",
+      "quizQuestions": [
+        {
+          "id": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2-q1",
+          "discoveryId": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2",
+          "question": "In the full six-degree-of-freedom model at a 14-degree launch angle, how often did the spinning naan travel farther than the baguette?",
+          "options": [
+            "50% of paired throws",
+            "75% of paired throws",
+            "95% of paired throws",
+            "100% of paired throws"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "At 14 degrees, the full model gave median ranges of 34.0 m for the naan and 23.1 m for the baguette, with the naan travelling farther in 95% of paired throws."
+        },
+        {
+          "id": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2-q2",
+          "discoveryId": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2",
+          "question": "Why did the reduced model predict a much shorter range (14.8 m) for the spinning naan than the full model (29.2 m) at 38 degrees?",
+          "options": [
+            "The reduced model ignored air drag completely",
+            "The pitching moment tumbled the disc in the reduced model, but made its spin axis precess slowly in the full model",
+            "The reduced model used a heavier naan than the full model",
+            "The full model assumed the naan was launched tip-first"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "In the reduced model, the pitching moment tumbles the disc, whereas in the full six-degree-of-freedom model, it causes the spin axis to precess slowly."
+        },
+        {
+          "id": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2-q3",
+          "discoveryId": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2",
+          "question": "Up to roughly what launch elevation did the spinning naan keep a majority of wins over the baguette?",
+          "options": [
+            "14 degrees",
+            "26 degrees",
+            "41 degrees",
+            "60 degrees"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The preprint reports that the spinning naan keeps a majority up to about 41 degrees, though without spin it rarely wins."
+        },
+        {
+          "id": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2-q4",
+          "discoveryId": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2",
+          "question": "How did throwing a baguette end over end compare to throwing it tip-first?",
+          "options": [
+            "It gave a wider range distribution and a longer median range",
+            "It gave a narrower range distribution but a shorter median range for every sampled rotation axis",
+            "It gave the exact same median range as a tip-first throw",
+            "It caused the baguette to precess slowly like a Frisbee"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "According to the study, a baguette rotating end over end has a narrower range distribution than a tip-first one, but a shorter median for every rotation axis sampled."
+        },
+        {
+          "id": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2-q5",
+          "discoveryId": "daily-20270102-baguette-vs-naan-the-surprisingl-843df2",
+          "question": "What do the authors identify as the main unknown in the study?",
+          "options": [
+            "The launch angle of the outdoor baguettes",
+            "The force coefficients of a tip-first baguette",
+            "The pitching moment of a naan",
+            "Whether spin affects a naan at all"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The summary explicitly states that the pitching moment of a naan is the main unknown."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2027-01-02",
+      "sourceType": "preprint",
+      "canonicalSourceHash": "843df2d1a634c84e695568dc"
+    },
+    {
+      "id": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e",
+      "title": "A Brain-Inspired Memory Store Nearly Doubles AI Multi-Hop Reasoning",
+      "categoryId": "tech-inventions",
+      "hook": "Instead of cramming nearly a million tokens into an AI model's context window, a new preprint architecture pairs a transformer with a persistent, versioned memory store—like a neocortex working alongside a hippocampus.",
+      "body": [
+        "Frontier AI models typically handle long inputs by stretching their context windows wider and wider. According to a new arXiv preprint introducing Sapience, complementary learning systems theory suggests that a single transformer is incomplete for that job. Much like a neocortex without a hippocampus, one substrate struggles to handle both fast episodic recall and slow generalization. The authors note that this brain-inspired framing is strictly an analogy for generating testable predictions, not an anatomical claim.",
+        "In Sapience, a replaceable transformer reader operates beside a persistent, versioned store. As the system reads new material, it extracts facts and tracks which newer facts replaced older ones. When a question arrives, the store selects only the few relevant facts the reader needs and can also supply material for weight updates. In preliminary tests with a fixed reader, feeding roughly 700 tokens from the store instead of a 959K-token raw window lifted 3-hop reasoning accuracy from 34.4% to 66.7%. On another benchmark, selection held around 82% accuracy across scales ranging from 2 million to 1 billion tokens.",
+        "Tracking what has changed over time also gives the architecture an edge on shifting information. On real Wikipedia revision histories, the store's record of which value replaced which outperformed naive relevance retrieval by 40.4 percentage points. In two-phase LoRA training experiments on models with up to 8 billion parameters, replaying phase-1 training rows verbatim from the store cut forgetting by 47.0 percentage points without hurting acquisition, which rose by 6.7 percentage points.",
+        "Crucially, the authors report that memory is not meant to run blindly on every query. While generic replay retained stale values on 14 of 81 superseded probes, current-only replay dropped that figure to 0 of 81. And in a lesion study testing six brain-inspired memory features, leaving all six switched on all the time cost up to 47.2 percentage points of P@1, whereas routing them per query yielded gains of 13 to 31 percentage points."
+      ],
+      "additionalDetails": [
+        {
+          "heading": "Closer Look: Long-Context Benchmarks",
+          "detail": "Across 11 retrieval-class tasks on RULER 128K, Sapience's selection tied full-context reading with one matched reader and led on the full response with a second reader by +3.9 points (95% CI [+1.6, +6.2])."
+        },
+        {
+          "heading": "Closer Look: Why Fact Extraction Matters",
+          "detail": "The authors report that the jump in 3-hop accuracy from 34.4% to 66.7% came mostly from fact extraction at ingest: providing all extracted facts reached 67.8%, while BM25 plus dense retrieval over them reached 60.0%."
+        }
+      ],
+      "didYouKnow": "In Sapience's tests, replaying only current facts reduced stale-value errors from 14 out of 81 superseded probes down to 0 out of 81—compared to 13.6% stale values in a volume-matched control.",
+      "imageCaption": "Conceptual illustration of a hybrid AI architecture pairing a transformer reader with a persistent, versioned memory store.",
+      "imageAttribution": "arXiv (cs.AI) · Curiosity Vector Diagram",
+      "imageLicense": "Curiosity Editorial SVG",
+      "readingTimeMinutes": 2,
+      "difficulty": "Intermediate",
+      "tags": [
+        "Artificial Intelligence",
+        "Long-Context Reasoning",
+        "Continual Learning",
+        "Transformers",
+        "Memory Architecture"
+      ],
+      "sourceReferences": [
+        {
+          "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+          "publisher": "arXiv (cs.AI)",
+          "url": "https://arxiv.org/abs/2612.51130v1",
+          "year": "2026"
+        }
+      ],
+      "relatedDiscoveryIds": [],
+      "popularityScore": 86,
+      "createdAt": "2027-01-02",
+      "quizQuestions": [
+        {
+          "id": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e-q1",
+          "discoveryId": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e",
+          "question": "In the Sapience preprint, what biological analogy do the authors use to describe pairing a transformer reader with a persistent memory store?",
+          "options": [
+            "A neocortex working alongside a hippocampus",
+            "A retina processing signals for the optic nerve",
+            "A cerebellum coordinating muscle memory",
+            "A spinal cord handling reflex arcs"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Drawing on complementary learning systems theory, the authors compare a transformer alone to a neocortex without a hippocampus, noting it is an analogy for testable predictions rather than an anatomical claim."
+        },
+        {
+          "id": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e-q2",
+          "discoveryId": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e",
+          "question": "With the reader fixed, how did 3-hop accuracy change when using ~700 tokens from the store instead of a ~959K-token raw window?",
+          "options": [
+            "It fell from 66.7% to 34.4%",
+            "It rose from 34.4% to 66.7%",
+            "It stayed flat at about 82%",
+            "It rose from 60.0% to 67.8%"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Replacing the ~959K-token raw context window with ~700 tokens selected from the store lifted 3-hop accuracy from 34.4% to 66.7%."
+        },
+        {
+          "id": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e-q3",
+          "discoveryId": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e",
+          "question": "How did Sapience's record of which value replaced which perform on real Wikipedia revision histories compared to naive relevance retrieval?",
+          "options": [
+            "It trailed by 3.9 points",
+            "It tied naive relevance retrieval",
+            "It beat naive relevance retrieval by 40.4 percentage points",
+            "It improved accuracy by 6.7 percentage points"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "The store's versioned record of which facts replaced older ones outperformed naive relevance retrieval by +40.4 percentage points on real Wikipedia revision histories."
+        },
+        {
+          "id": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e-q4",
+          "discoveryId": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e",
+          "question": "What happened in the two-phase LoRA experiment when phase-1 training rows were replayed verbatim from the store on models up to 8B parameters?",
+          "options": [
+            "Forgetting dropped by 47.0pp without hurting acquisition (+6.7pp)",
+            "Acquisition dropped by 47.0pp while forgetting stayed the same",
+            "Stale values increased to 14 out of 81 superseded probes",
+            "Both forgetting and acquisition increased by 13.6%"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Verbatim replay from the store reduced forgetting by 47.0 percentage points while acquisition improved by 6.7 percentage points."
+        },
+        {
+          "id": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e-q5",
+          "discoveryId": "daily-20270102-a-brain-inspired-memory-store-ne-09c33e",
+          "question": "What did the lesion study reveal about turning on all six brain-inspired memory features for every query?",
+          "options": [
+            "It achieved the highest accuracy across every benchmark",
+            "It cost up to 47.2pp of P@1, whereas per-query routing gained 13-31pp",
+            "It reduced token usage from 959K to 700 tokens",
+            "It had no measurable effect on P@1"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Keeping all six brain-inspired memory features always on hurt performance by up to 47.2 percentage points of P@1, while routing them per query yielded gains of 13 to 31 percentage points."
+        }
+      ],
+      "origin": "daily-feed",
+      "discoveredDate": "2027-01-02",
+      "sourceType": "preprint",
+      "canonicalSourceHash": "09c33e64ba8a5a9f63e19723"
+    },
     {
       "id": "daily-20270101-can-a-time-traveler-outrun-the-s-3caef4",
       "title": "Can a Time Traveler Outrun the Second Law of Thermodynamics?",
